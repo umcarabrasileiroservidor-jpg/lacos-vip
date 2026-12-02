@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-02T16:00:12.409Z",
+  "atualizadoEm": "2026-12-02T16:14:18.674Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -611,7 +611,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": false,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-26T08:08:16.316Z"
     },
@@ -636,7 +636,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": false,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-26T08:06:45.279Z"
     },
@@ -768,11 +768,11 @@
     {
       "id": "produto-c7e692c6-6d49-44e9-95aa-5cd1e53c502e",
       "ref": "075",
-      "nome": "Borboleta Natal",
+      "nome": "Borboleta Natal (O Par)",
       "slug": "borboleta-natal",
       "descricao": "",
-      "preco": 3.33,
-      "unidade": "2 peças ",
+      "preco": 4,
+      "unidade": "Par ",
       "categoria": "outros",
       "fotos": [
         {
@@ -811,7 +811,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": false,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T15:29:55.170Z"
     },
@@ -836,7 +836,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": false,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T15:29:10.399Z"
     },
@@ -936,7 +936,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": false,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T14:57:31.833Z"
     },
@@ -961,7 +961,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": false,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T14:56:53.795Z"
     },
@@ -986,7 +986,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": false,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T14:56:10.431Z"
     },
@@ -1011,7 +1011,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": false,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T14:28:25.413Z"
     },
@@ -1832,7 +1832,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": true,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-17T00:00:00.000Z"
     },
@@ -1878,7 +1878,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": true,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-17T00:00:00.000Z"
     },
@@ -1892,13 +1892,6 @@
       "unidade": "unidade",
       "categoria": "lacos",
       "fotos": [
-        {
-          "id": "p003-1-44b28d",
-          "w": 3024,
-          "h": 4032,
-          "ext": "webp",
-          "original": "p003-1-44b28d.jpg"
-        },
         {
           "id": "p003-2-84b239",
           "w": 896,
