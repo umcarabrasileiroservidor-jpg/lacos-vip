@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-11-26T08:38:27.119Z",
+  "atualizadoEm": "2026-12-02T16:00:12.409Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -65,6 +65,231 @@
     }
   ],
   "produtos": [
+    {
+      "id": "produto-537ec8e1-82a4-4172-af54-6238c1f1db03",
+      "ref": "103",
+      "nome": "Laço único ( pérola )",
+      "slug": "laco-unico-perola",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6bahzh-c2ed0d30",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6bahzh-c2ed0d30.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:59:40.269Z"
+    },
+    {
+      "id": "produto-f1ed1393-7fde-40cd-a24f-fe5262ae19d1",
+      "ref": "102",
+      "nome": "Laço único ( meia cana)",
+      "slug": "laco-unico-meia-cana",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6b9mhy-7da0563f",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6b9mhy-7da0563f.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:53:02.947Z"
+    },
+    {
+      "id": "produto-78d0f689-3bf4-4e93-aebc-0de8b6835f09",
+      "ref": "101",
+      "nome": "Laço 3 camadas coração (vermelho)",
+      "slug": "laco-3-camadas-coracao-vermelho",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6b16g6-400511d2",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6b16g6-400511d2.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:52:20.135Z"
+    },
+    {
+      "id": "produto-2d61dc42-a152-41bf-ad15-ab2651d3043c",
+      "ref": "100",
+      "nome": "Laço pontinhos dourados ( pérola )",
+      "slug": "laco-pontinhos-dourados-perola",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6b0ldt-b94f216d",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6b0ldt-b94f216d.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:51:37.614Z"
+    },
+    {
+      "id": "produto-985cf4a4-c548-4724-8719-e2e22efa381e",
+      "ref": "099",
+      "nome": "Laço pontinhos dourados ( meia cana)",
+      "slug": "laco-pontinhos-dourados-meia-cana",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6az2ut-adbf6962",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6az2ut-adbf6962.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:50:04.104Z"
+    },
+    {
+      "id": "produto-e662bd0c-93b7-4a3c-9f55-c053b2ba1457",
+      "ref": "098",
+      "nome": "Laço grinch",
+      "slug": "laco-grinch",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6axhmb-a5771c93",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6axhmb-a5771c93.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:48:38.891Z"
+    },
+    {
+      "id": "produto-ebfd5fdc-c428-4499-a95b-e1a6a18cd00b",
+      "ref": "097",
+      "nome": "Laço 3 camadas coração (branco)",
+      "slug": "laco-3-camadas-coracao-branco",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6av450-eafa7a54",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6av450-eafa7a54.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:47:43.313Z"
+    },
+    {
+      "id": "produto-46aee605-80dd-4f4a-ba39-e65203e2781d",
+      "ref": "096",
+      "nome": "Laço dourado ",
+      "slug": "laco-dourado",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6au0jc-08fc46f9",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6au0jc-08fc46f9.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:46:53.648Z"
+    },
+    {
+      "id": "produto-150c045a-f672-4871-83e0-43f58bc129fd",
+      "ref": "095",
+      "nome": "Laço prata",
+      "slug": "laco-prata",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6atb1h-11c7719d",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6atb1h-11c7719d.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:45:55.248Z"
+    },
     {
       "id": "produto-29e564a9-3967-420e-9194-1356344933e9",
       "ref": "094",
@@ -2743,7 +2968,13 @@
         "produto-c63fccf7-fe8d-47b9-b5ce-098b6f369c1e",
         "produto-dadb5909-7d40-465e-bf6f-beb1e13c2b47",
         "produto-c9a6e5ba-52dd-43cc-b912-43e0bf46bf03",
-        "produto-4bbfe0fc-4ee0-4952-95b5-9cd8f4c817e8"
+        "produto-4bbfe0fc-4ee0-4952-95b5-9cd8f4c817e8",
+        "produto-e662bd0c-93b7-4a3c-9f55-c053b2ba1457",
+        "produto-985cf4a4-c548-4724-8719-e2e22efa381e",
+        "produto-2d61dc42-a152-41bf-ad15-ab2651d3043c",
+        "produto-78d0f689-3bf4-4e93-aebc-0de8b6835f09",
+        "produto-f1ed1393-7fde-40cd-a24f-fe5262ae19d1",
+        "produto-537ec8e1-82a4-4172-af54-6238c1f1db03"
       ],
       "musica": {
         "ativa": true,
@@ -2792,7 +3023,10 @@
         "produto-f232749c-3fed-4d8c-9ecf-684595ac7a91",
         "produto-703ef2da-5f13-4e15-bf36-751e2dfa0d10",
         "produto-e2776073-b90a-44d2-b5c1-f1947345185e",
-        "produto-29e564a9-3967-420e-9194-1356344933e9"
+        "produto-29e564a9-3967-420e-9194-1356344933e9",
+        "produto-150c045a-f672-4871-83e0-43f58bc129fd",
+        "produto-46aee605-80dd-4f4a-ba39-e65203e2781d",
+        "produto-ebfd5fdc-c428-4499-a95b-e1a6a18cd00b"
       ],
       "musica": {
         "ativa": true,
