@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-02T23:46:23.625Z",
+  "atualizadoEm": "2026-12-02T23:54:21.324Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -65,6 +65,81 @@
     }
   ],
   "produtos": [
+    {
+      "id": "produto-6f3cad8c-2203-4111-9b3a-d3f6c34e1224",
+      "ref": "106",
+      "nome": "Lacinhos dourados com coração ",
+      "slug": "lacinhos-dourados-com-coracao",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6s8k61-7491e82a",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6s8k61-7491e82a.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T23:53:47.824Z"
+    },
+    {
+      "id": "produto-c2fdb959-6ad1-4082-97f1-7100289f3805",
+      "ref": "105",
+      "nome": "Lacinhos dourados ",
+      "slug": "lacinhos-dourados-2",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6s662v-7b6955f6",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6s662v-7b6955f6.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T23:51:28.929Z"
+    },
+    {
+      "id": "produto-43ca1081-93f8-4848-8941-fdc28231a420",
+      "ref": "104",
+      "nome": "Laço de renda ",
+      "slug": "laco-de-renda-2",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6s2lqu-743334fe",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6s2lqu-743334fe.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T23:46:33.438Z"
+    },
     {
       "id": "produto-537ec8e1-82a4-4172-af54-6238c1f1db03",
       "ref": "103",
@@ -493,7 +568,7 @@
     {
       "id": "produto-21668f6f-8156-43bb-912f-6544cfcea08c",
       "ref": "086",
-      "nome": "Lacinhos dourados",
+      "nome": "Lacinhos dourados com coração ",
       "slug": "lacinhos-dourados",
       "descricao": "",
       "preco": 5,
@@ -511,7 +586,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": false,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-26T08:21:49.578Z"
     },
@@ -3019,7 +3094,10 @@
         "produto-29e564a9-3967-420e-9194-1356344933e9",
         "produto-150c045a-f672-4871-83e0-43f58bc129fd",
         "produto-46aee605-80dd-4f4a-ba39-e65203e2781d",
-        "produto-ebfd5fdc-c428-4499-a95b-e1a6a18cd00b"
+        "produto-ebfd5fdc-c428-4499-a95b-e1a6a18cd00b",
+        "produto-43ca1081-93f8-4848-8941-fdc28231a420",
+        "produto-c2fdb959-6ad1-4082-97f1-7100289f3805",
+        "produto-6f3cad8c-2203-4111-9b3a-d3f6c34e1224"
       ],
       "musica": {
         "ativa": true,
