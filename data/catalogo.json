@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-02T23:54:21.324Z",
+  "atualizadoEm": "2026-12-03T00:38:30.645Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -1985,7 +1985,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": true,
-      "esgotado": false,
+      "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-17T00:00:00.000Z"
     },
