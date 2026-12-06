@@ -171,7 +171,14 @@ function renderBarra(msg) {
   if (barra.dataset.chave === chave) return;
   barra.dataset.chave = chave;
   barra.hidden = !html; barra.className = cls; barra.innerHTML = html;
+  medirBarra();
 }
+// reserva espaço no fim da página do tamanho da barra, para ela nunca cobrir os botões da tela
+function medirBarra() {
+  const barra = $('[data-barra]');
+  document.documentElement.style.setProperty('--barra-alt', barra && !barra.hidden ? `${barra.offsetHeight}px` : '0px');
+}
+addEventListener('resize', medirBarra);
 
 /* ------------------------------------------------------------------ modal */
 function modal({ titulo, corpo, botoes = [{ texto: 'Fechar' }], aoAbrir }) {
@@ -349,8 +356,9 @@ function telaProduto(id) {
   </div>
   <div class="linha-botoes" style="justify-content:space-between">
     <button class="btn btn-perigo" data-acao="excluir-produto" data-id="${p.id}">🗑 Excluir produto</button>
-    <span class="linha-botoes"><button class="btn" data-acao="duplicar-produto" data-id="${p.id}">Duplicar</button>${p.visivel && p.slug ? `<a class="btn" href="../produto/${esc(p.slug)}/" target="_blank">Ver no site ↗</a>` : ''}<a class="btn btn-p" href="#/produtos">Concluir</a></span>
-  </div>` };
+    <span class="linha-botoes"><button class="btn" data-acao="duplicar-produto" data-id="${p.id}">Duplicar</button>${p.visivel && p.slug ? `<a class="btn" href="../produto/${esc(p.slug)}/" target="_blank">Ver no site ↗</a>` : ''}<a class="btn btn-concluir" href="#/produtos">✓ Concluir edição</a></span>
+  </div>
+  <p class="ajuda fim-edicao">“Concluir edição” só volta para a lista. Para os clientes verem as mudanças, use <b>Publicar no site</b> na barra de baixo.</p>` };
 }
 
 function proximaRef() {
@@ -512,7 +520,7 @@ function telaCampanha(id) {
     ${sw(A, 'efeitos.luzes', c.tema === 'reveillon' ? 'Estrelas cintilando no banner' : 'Pisca-pisca e enfeites no topo', c.efeitos?.luzes ?? true)}
     <p class="ajuda">Os efeitos são leves e somem automaticamente para quem configurou o celular para “reduzir movimento”.</p>
   </div>
-  <div class="linha-botoes" style="justify-content:space-between"><button class="btn btn-perigo" data-acao="excluir-campanha" data-id="${c.id}">Excluir campanha</button><a class="btn btn-p" href="#/campanhas">Concluir</a></div>` };
+  <div class="linha-botoes" style="justify-content:space-between"><button class="btn btn-perigo" data-acao="excluir-campanha" data-id="${c.id}">Excluir campanha</button><a class="btn btn-concluir" href="#/campanhas">✓ Concluir edição</a></div>` };
 }
 
 /* ---------- Configurações ---------- */
