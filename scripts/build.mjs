@@ -33,7 +33,7 @@ await cp(path.join(RAIZ, 'audio'), path.join(DIST, 'audio-loja'), { recursive: t
 // Versão dos arquivos (evita que o celular do cliente use CSS/JS antigos)
 const hashDe = async (f) => createHash('sha1').update(await readFile(path.join(DIST, f))).digest('hex').slice(0, 8);
 const V = {};
-for (const f of ['css/loja.css', 'js/loja.js', 'js/nucleo.js', 'js/paginas.js', 'js/musica.js', 'js/efeitos.js']) V[f] = await hashDe(f);
+for (const f of ['css/loja.css', 'css/pedido.css', 'js/loja.js', 'js/nucleo.js', 'js/paginas.js', 'js/musica.js', 'js/efeitos.js', 'js/pedido.js']) V[f] = await hashDe(f);
 const dadosJson = JSON.stringify(publico);
 await writeFile(path.join(DIST, 'dados.json'), dadosJson);
 
@@ -163,10 +163,21 @@ for (const p of dados.produtos.filter((x) => x.visivel)) {
   nProdutos++;
 }
 
+// Fotos do pedido: aberta pelo link que vai na mensagem do WhatsApp (o pedido fica no próprio endereço)
+await mkdir(path.join(DIST, 'pedido'), { recursive: true });
+await writeFile(path.join(DIST, 'pedido', 'index.html'), pagina({
+  titulo: `Fotos do pedido | ${l.nome}`,
+  descricao: 'Fotos e quantidades dos produtos deste pedido.',
+  imagem: capaLoja,
+  classe: 'pg-pedido',
+  extraHead: `<meta name="robots" content="noindex">\n<link rel="stylesheet" href="${BASE}css/pedido.css?v=${V['css/pedido.css']}">\n<script type="module" src="${BASE}js/pedido.js?v=${V['js/pedido.js']}"></script>`,
+  corpo: '<section class="pr" data-pedido-recebido><p class="pr-nota">Carregando pedido…</p></section>',
+}));
+
 // 404, manifest, robots, sitemap
 await writeFile(path.join(DIST, '404.html'), pagina({ titulo: `Página não encontrada | ${l.nome}`, descricao: l.descricao, corpo: `<section class="secao vazio-pagina"><h1>Ops! Página não encontrada.</h1><p>O produto pode ter saído do catálogo.</p><a class="btn btn-primario" href="${BASE}">Ver catálogo</a></section>` }));
 await writeFile(path.join(DIST, 'manifest.webmanifest'), JSON.stringify({ name: l.nome, short_name: l.nome, start_url: BASE, display: 'standalone', background_color: '#FBF8F4', theme_color: '#861D47', lang: 'pt-BR', icons: [192, 512].map((n) => ({ src: `${BASE}img/icone-${n}.png`, sizes: `${n}x${n}`, type: 'image/png' })) }));
-await writeFile(path.join(DIST, 'robots.txt'), `User-agent: *\nDisallow: ${BASE}painel/\n${URL_SITE ? `Sitemap: ${URL_SITE}/sitemap.xml\n` : ''}`);
+await writeFile(path.join(DIST, 'robots.txt'), `User-agent: *\nDisallow: ${BASE}painel/\nDisallow: ${BASE}pedido/\n${URL_SITE ? `Sitemap: ${URL_SITE}/sitemap.xml\n` : ''}`);
 if (URL_SITE) {
   const urls = [`${URL_SITE}/`, ...dados.produtos.filter((p) => produtoVisivel(p, ativas)).map((p) => `${URL_SITE}/produto/${p.slug}/`)];
   await writeFile(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
