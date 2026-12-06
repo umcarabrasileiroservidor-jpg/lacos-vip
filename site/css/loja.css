@@ -440,3 +440,101 @@ body.sem-luzes .secao-campanha .deco { display: none; }
 @media (max-width: 419px) { .btn-sacola > span { display: none; } .btn-sacola { padding: 0 8px; gap: 6px; } }
 .comprar .btn-grande { min-width: 0; }
 @media (max-width: 419px) { .comprar .btn-grande { padding: 0 12px; } .comprar .btn-grande .i { display: none; } }
+
+/* =================================================================
+   MOVIMENTO E ACABAMENTO — aparece ao rolar, historinha do "Como comprar",
+   fita corrida, barra de progresso. Tudo some para quem pede "reduzir movimento".
+   ================================================================= */
+body { overflow-x: clip; }
+.progresso { position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 50; transform: scaleX(0); transform-origin: 0 50%; background: linear-gradient(90deg, var(--vinho), var(--rose) 60%, var(--ouro)); pointer-events: none; }
+body.tema-natal .progresso { background: linear-gradient(90deg, #A8142B, #D6B062 50%, #165540); }
+body.tema-reveillon .progresso { background: linear-gradient(90deg, #7A5A16, #E8CF8C 50%, #B8913A); }
+.topo { transition: box-shadow .3s, background-color .3s; }
+body.rolou .topo { box-shadow: 0 8px 28px rgba(60, 20, 35, .08); }
+
+/* Aparecer ao rolar (só quando o JS liga a classe .mov) */
+.mov [data-rv]:not(.visto) { opacity: 0; }
+.mov [data-rv].visto { animation: rv-sobe .8s cubic-bezier(.2, .7, .2, 1) backwards; animation-delay: calc(var(--rv-i, 0) * 80ms); }
+@keyframes rv-sobe { from { opacity: 0; transform: translateY(28px) scale(.98); } }
+
+/* Título do topo surgindo palavra por palavra + fotos entrando */
+.mov .hero h2 .pal { display: inline-block; animation: pal-sobe .9s cubic-bezier(.2, .7, .2, 1) backwards; animation-delay: calc(var(--w) * 90ms + .1s); }
+@keyframes pal-sobe { from { opacity: 0; transform: translateY(.55em) rotate(2deg); filter: blur(4px); } }
+.mov .hero-texto > :not(h2) { animation: rv-sobe .8s cubic-bezier(.2, .7, .2, 1) backwards; animation-delay: calc(var(--n-pal, 4) * 90ms + .25s); }
+.mov .hero-texto > .sobretitulo { animation-delay: 0s; }
+.mov .hero .mosaico img, .mov .hero-imagem img { animation: foto-entra 1s cubic-bezier(.2, .7, .2, 1) backwards; will-change: transform; }
+.mov .hero .mosaico img:nth-child(2) { animation-delay: .15s; } .mov .hero .mosaico img:nth-child(3) { animation-delay: .3s; }
+@keyframes foto-entra { from { opacity: 0; transform: translateY(30px) scale(.94); } }
+.hero:not(.hero-campanha)::after { content: ""; position: absolute; right: -50px; bottom: -60px; width: 280px; aspect-ratio: 1.25; background: url(../img/laco.png) center / contain no-repeat; opacity: .07; transform: rotate(-14deg); pointer-events: none; animation: flutua 9s ease-in-out infinite; }
+.hero:not(.hero-campanha) > * { position: relative; z-index: 1; }
+@keyframes flutua { 50% { transform: rotate(-8deg) translateY(-14px); } }
+
+/* Títulos das seções com um traço de enfeite */
+.secao-topo .sobretitulo::before, .camp-cabeca .sobretitulo::before { content: ""; display: inline-block; width: 18px; height: 1.5px; background: currentColor; vertical-align: middle; margin: -2px 8px 0 0; }
+
+/* Cartões: foto aproxima de leve ao passar o mouse */
+.card-fotos img { transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+@media (hover: hover) { .card:hover .card-fotos img { transform: scale(1.045); } }
+.cat { transition: transform .3s, box-shadow .3s; }
+@media (hover: hover) { .cat:hover { transform: translateY(-3px); box-shadow: var(--sombra-forte); } }
+.cat-nome::after { content: ""; display: block; height: 2px; width: 0; background: currentColor; transition: width .35s; margin-top: 2px; }
+.cat:hover .cat-nome::after { width: 100%; }
+
+/* Brilho que passa nos botões principais */
+.btn-primario, .btn-add, .btn-whats, .btn-tema, .btn-sacola { position: relative; overflow: hidden; isolation: isolate; }
+.btn-primario::after, .btn-add::after, .btn-whats::after, .btn-tema::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, .28) 50%, transparent 70%); transform: translateX(-120%); transition: transform .7s; }
+@media (hover: hover) { .btn-primario:hover::after, .btn-add:hover::after, .btn-whats:hover::after, .btn-tema:hover::after { transform: translateX(120%); } }
+
+/* Fita corrida com as categorias */
+.fita { --fita-fundo: var(--vinho); --fita-texto: #fff; --fita-enfeite: #F2C9B8; width: 110vw; margin: 30px 0 22px calc(50% - 55vw); background: var(--fita-fundo); color: var(--fita-texto); overflow: hidden; transform: rotate(-1.2deg); box-shadow: 0 10px 24px rgba(60, 20, 35, .12); }
+body.tema-natal .fita { --fita-fundo: #0E3B2C; --fita-texto: #FBF2DC; --fita-enfeite: #D6B062; }
+body.tema-reveillon .fita { --fita-fundo: #1F1A14; --fita-texto: #F3DFA8; --fita-enfeite: #B8913A; }
+.fita-trilho { display: flex; align-items: center; gap: 22px; width: max-content; padding: 11px 0; animation: fita-corre 38s linear infinite; }
+.fita-trilho span { font-size: 13px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; white-space: nowrap; }
+.fita-trilho .i { width: 22px; height: 22px; color: var(--fita-enfeite); }
+@keyframes fita-corre { to { transform: translateX(-50%); } }
+
+/* Historinha do "Como comprar" */
+.historia { display: grid; gap: 14px; }
+.historia-palco { position: sticky; top: calc(var(--altura-topo, 112px) + 10px); box-shadow: 0 -12px 0 6px var(--tema-fundo), var(--sombra); z-index: 2; height: 250px; border-radius: 24px; overflow: hidden; background: radial-gradient(120% 120% at 0% 0%, #fff 0%, var(--vinho-claro) 100%); border: 1px solid var(--linha); }
+.cena { position: absolute; inset: 0; display: grid; place-items: center; align-content: center; gap: 12px; padding: 18px; opacity: 0; transform: translateY(18px) scale(.97); transition: opacity .5s, transform .6s cubic-bezier(.2, .7, .2, 1); pointer-events: none; }
+.cena.on { opacity: 1; transform: none; }
+.leque { position: relative; width: min(330px, 86%); height: 150px; }
+.leque img, .leque .sem-foto { position: absolute; left: 50%; top: 50%; width: 38%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; border-radius: 14px; border: 3px solid #fff; box-shadow: 0 10px 26px rgba(60, 20, 35, .18); background: var(--areia); transform: translate(-50%, -50%) translateX(calc((var(--k) - 1) * 70%)) rotate(calc((var(--k) - 1) * 9deg)); transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
+.leque img:nth-child(2) { z-index: 1; }
+.cena:not(.on) .leque img { transform: translate(-50%, -50%) rotate(0deg) scale(.9); }
+.cena-legenda { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 13.5px; color: var(--suave); }
+.cena-legenda .i { width: 18px; color: var(--vinho); }
+.chat { position: relative; width: min(340px, 100%); border-radius: 18px; overflow: hidden; background: #EFE7DE; box-shadow: 0 10px 30px rgba(60, 20, 35, .14); text-align: left; }
+.chat-topo { display: flex; align-items: center; gap: 8px; margin: 0; padding: 9px 14px; background: #1F8F4E; color: #fff; font-size: 13px; font-weight: 600; }
+.chat-topo .i { width: 18px; }
+.balao { margin: 10px 12px 12px; padding: 9px 11px; border-radius: 12px; font-size: 12px; line-height: 1.4; box-shadow: 0 1px 1px rgba(0, 0, 0, .08); }
+.balao p { margin: 0; }
+.balao ul { list-style: none; margin: 6px 0 0; padding: 0; display: grid; gap: 2px; }
+.balao li { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.balao-eu { background: #D9FDD3; margin-left: 34px; border-top-right-radius: 4px; }
+.balao-loja { background: #fff; margin-right: 34px; border-top-left-radius: 4px; }
+.balao-total { margin-top: 6px !important; padding-top: 6px; border-top: 1px dashed rgba(0, 0, 0, .15); }
+.cena-2.on .balao li { animation: rv-sobe .5s backwards; }
+.cena-2.on .balao li:nth-child(2) { animation-delay: .12s; } .cena-2.on .balao li:nth-child(3) { animation-delay: .24s; }
+.selo-ok { position: absolute; right: 12px; bottom: -2px; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--verde-whats); color: #fff; box-shadow: 0 6px 16px rgba(31, 143, 78, .35); transform: scale(0); transition: transform .5s cubic-bezier(.3, 1.6, .5, 1) .25s; }
+.cena-3 .chat { overflow: visible; padding-bottom: 18px; }
+.cena-3.on .selo-ok { transform: scale(1); }
+.historia-passos li { min-height: 34vh; align-items: center; transition: opacity .4s, border-color .4s, box-shadow .4s; opacity: .5; }
+.historia-passos li.on { opacity: 1; border-color: color-mix(in srgb, var(--vinho) 40%, var(--linha)); box-shadow: var(--sombra-forte); }
+.historia-passos li.on .passo-n { background: var(--vinho); color: #fff; }
+.passo-n { transition: background .4s, color .4s; }
+@media (min-width: 860px) {
+  .historia { grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+  .historia-palco { height: 440px; top: calc(var(--altura-topo, 80px) + 40px); }
+  .historia-passos { grid-template-columns: 1fr !important; gap: 16px; padding: 60px 0 120px; }
+  .historia-passos li { min-height: 40vh; padding: 28px; }
+  .historia-passos h3 { font-size: 20px; }
+  .historia-passos p { font-size: 15px; }
+  .leque { height: 240px; }
+  .balao { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fita-trilho { animation: none; flex-wrap: wrap; width: auto; justify-content: center; }
+  .fita-trilho > :nth-child(n + 15) { display: none; }
+}

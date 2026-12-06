@@ -160,10 +160,11 @@ export function renderSecoes(dados, ctx) {
     } else if (s.tipo === 'todos') {
       html.push(renderTodos(dados, ctx, s));
     } else if (s.tipo === 'comoComprar') {
-      html.push(renderComoComprar(dados, s));
+      html.push(renderComoComprar(dados, ctx, s));
     }
   }
-  return html.join('\n');
+  const fita = renderFita(dados, ativas);
+  return (fita ? fita + '\n' : '') + html.join('\n');
 }
 
 export function renderTodos(dados, ctx, s) {
@@ -191,15 +192,44 @@ export function renderTodos(dados, ctx, s) {
 </section>`;
 }
 
-function renderComoComprar(dados, s) {
+/** Fita corrida com as categorias, logo abaixo do topo da página (só enfeite). */
+function renderFita(dados, ativas) {
+  const nomes = dados.categorias.filter((c) => c.visivel && dados.produtos.some((p) => p.categoria === c.id && produtoVisivel(p, ativas))).map((c) => c.nome);
+  if (nomes.length < 3) return '';
+  const trecho = nomes.map((n) => `<span>${esc(n)}</span>${icone('laco')}`).join('');
+  return `<div class="fita" aria-hidden="true"><div class="fita-trilho">${trecho}${trecho}</div></div>`;
+}
+
+/** "Como comprar" contado como uma historinha: a cena ao lado muda conforme a pessoa rola os passos. */
+function renderComoComprar(dados, ctx, s) {
   const min = dados.loja.pedidoMinimo;
+  const { ativas } = ctx;
+  const vistos = new Set();
+  const cats = new Set();
+  // três exemplos de categorias diferentes, só para ilustrar a cena
+  const exemplos = [
+    ...produtosDaSecao(dados, dados.inicio.secoes.find((x) => x.tipo === 'destaques') || {}, ativas),
+    ...produtosDaSecao(dados, dados.inicio.secoes.find((x) => x.tipo === 'novidades') || {}, ativas),
+    ...dados.produtos.filter((p) => produtoVisivel(p, ativas)),
+  ].filter((p) => !p.esgotado && p.fotos[0] && !vistos.has(p.id) && !cats.has(p.categoria) && vistos.add(p.id) && cats.add(p.categoria)).slice(0, 3);
+  const qtds = [12, 6, 10];
+  const total = exemplos.reduce((t, p, i) => t + p.preco * qtds[i], 0);
+  const fotos = exemplos.map((p, i) => `<img src="${urlFoto(ctx.base, p.fotos[0], 400)}" alt="" loading="lazy" width="${p.fotos[0].w}" height="${p.fotos[0].h}" style="--k:${i}">`).join('');
+  const linhas = exemplos.map((p, i) => `<li><b>${qtds[i]}x</b> ${esc(p.nome)}</li>`).join('');
   return `<section class="secao secao-como" id="como-comprar">
   ${cabecalhoSecao(s.titulo || 'Como comprar', s.subtitulo)}
-  <ol class="passos">
-    <li><span class="passo-n">1</span><div><h3>Escolha os produtos</h3><p>Toque em <strong>Adicionar</strong> e ajuste as quantidades no carrinho.</p></div></li>
-    <li><span class="passo-n">2</span><div><h3>Envie pelo WhatsApp</h3><p>O pedido vai prontinho, com itens, códigos (REF) e total${min ? `. Pedido mínimo de <strong>${dinheiro(min)}</strong>` : ''}.</p></div></li>
-    <li><span class="passo-n">3</span><div><h3>Confirmamos com você</h3><p>Combinamos pagamento, entrega e tiramos todas as suas dúvidas na conversa.</p></div></li>
-  </ol>
+  <div class="historia" data-historia>
+    <div class="historia-palco" aria-hidden="true">
+      <div class="cena cena-1 on" data-cena="1"><div class="leque">${fotos || `<span class="sem-foto">${icone('laco')}</span>`}</div><p class="cena-legenda">${icone('sacola')} Toque em <b>Adicionar</b></p></div>
+      <div class="cena cena-2" data-cena="2"><div class="chat"><p class="chat-topo">${icone('whats')} ${esc(dados.loja.nome)}</p><div class="balao balao-eu"><p>${esc(dados.loja.mensagemPedido || 'Olá! Gostaria de fazer este pedido:')}</p><ul>${linhas}</ul>${exemplos.length ? `<p class="balao-total">Total: <b>${dinheiro(total)}</b></p>` : ''}</div></div></div>
+      <div class="cena cena-3" data-cena="3"><div class="chat"><p class="chat-topo">${icone('whats')} ${esc(dados.loja.nome)}</p><div class="balao balao-loja"><p>Recebemos seu pedido! Vamos combinar o pagamento e a entrega. 💕</p></div><span class="selo-ok">${icone('check')}</span></div></div>
+    </div>
+    <ol class="passos historia-passos">
+      <li data-passo="1" class="on"><span class="passo-n">1</span><div><h3>Escolha os produtos</h3><p>Toque em <strong>Adicionar</strong> e ajuste as quantidades no carrinho.</p></div></li>
+      <li data-passo="2"><span class="passo-n">2</span><div><h3>Envie pelo WhatsApp</h3><p>O pedido vai prontinho, com itens, códigos (REF) e total${min ? `. Pedido mínimo de <strong>${dinheiro(min)}</strong>` : ''}.</p></div></li>
+      <li data-passo="3"><span class="passo-n">3</span><div><h3>Confirmamos com você</h3><p>Combinamos pagamento, entrega e tiramos todas as suas dúvidas na conversa.</p></div></li>
+    </ol>
+  </div>
 </section>`;
 }
 
