@@ -1,7 +1,7 @@
 // Comportamento da vitrine: pedido, favoritos, busca, filtros, galeria e campanhas.
 import {
   esc, dinheiro, semAcento, cartaoProduto, campanhasAtivas, produtoVisivel, ordenarDisponiveis,
-  urlFoto, urlProduto, precoUnidade, mensagemPedido, linkWhats, icone,
+  urlFoto, urlProduto, precoUnidade, mensagemPedido, linkWhats, icone, codificarItensPedido,
 } from './nucleo.js';
 import { renderFaixa, renderHero, renderSecoes } from './paginas.js';
 
@@ -154,7 +154,8 @@ function renderGavetaPedido() {
 function finalizar() {
   const itens = itensPedido().filter(({ p }) => !p.esgotado);
   if (!itens.length) return;
-  const texto = mensagemPedido(loja, itens, cliente);
+  const linkFotos = `${location.origin}${BASE}pedido/?i=${codificarItensPedido(itens, [...PRODUTOS.keys()])}${cliente.nome ? `&n=${encodeURIComponent(cliente.nome.trim().slice(0, 40))}` : ''}`;
+  const texto = mensagemPedido(loja, itens, { ...cliente, linkFotos });
   window.open(linkWhats(loja.whatsapp, texto), '_blank', 'noopener');
 }
 

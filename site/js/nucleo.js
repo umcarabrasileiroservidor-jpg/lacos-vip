@@ -155,7 +155,42 @@ export function mensagemPedido(loja, itens, extras = {}) {
   if (extras.nome) linhas.push(`Nome: ${extras.nome}`);
   if (extras.cidade) linhas.push(`Cidade: ${extras.cidade}`);
   if (extras.obs) linhas.push(`Observação: ${extras.obs}`);
+  if (extras.linkFotos) linhas.push('', '📷 *Fotos do pedido* (toque para ver):', extras.linkFotos);
   return linhas.join('\n');
+}
+
+// ---------- link "fotos do pedido" ----------
+// O pedido vai codificado no próprio link (sem servidor): ?i=chave.qtd_chave.qtd
+// A chave é o id do produto sem "produto-", encurtado para 8 letras quando isso não confunde com outro produto.
+const PREFIXO_ID = 'produto-';
+const idCurto = (id) => (String(id).startsWith(PREFIXO_ID) ? String(id).slice(PREFIXO_ID.length) : String(id));
+
+export function chaveProduto(id, todosIds) {
+  const c = idCurto(id);
+  if (c.length <= 8) return c;
+  const pre = c.slice(0, 8);
+  const unica = todosIds.every((outro) => outro === id || !idCurto(outro).startsWith(pre));
+  return unica ? pre : c;
+}
+
+export function codificarItensPedido(itens, todosIds) {
+  return itens.map(({ p, q }) => `${chaveProduto(p.id, todosIds)}.${q}`).join('_');
+}
+
+/** Lê ?i= de volta para [{ chave, q, p }] (p = null se o produto saiu do catálogo). */
+export function decodificarItensPedido(codigo, produtos) {
+  const porCurto = new Map(produtos.map((p) => [idCurto(p.id), p]));
+  return String(codigo || '').split('_').map((parte) => {
+    const m = /^([a-z0-9-]+)\.(\d{1,3})$/i.exec(parte.trim());
+    if (!m) return null;
+    const chave = m[1].toLowerCase();
+    let p = porCurto.get(chave) || null;
+    if (!p) {
+      const candidatos = produtos.filter((x) => idCurto(x.id).startsWith(chave));
+      if (candidatos.length === 1) [p] = candidatos;
+    }
+    return { chave, q: Number(m[2]), p };
+  }).filter((x) => x && x.q > 0);
 }
 
 export function linkWhats(numero, texto) {
