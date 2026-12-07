@@ -16,7 +16,7 @@ img { display: block; max-width: 100%; }
 /* Estrutura */
 .estrutura { display: grid; min-height: 100vh; grid-template-columns: 1fr; }
 .lateral { display: none; }
-.principal { padding: 0 0 140px; min-width: 0; }
+.principal { padding: 0 0 calc(84px + var(--barra-alt, 0px) + env(safe-area-inset-bottom)); min-width: 0; }
 .topo { position: sticky; top: 0; z-index: 20; background: var(--papel); border-bottom: 1px solid var(--linha); padding: 12px 16px; display: flex; align-items: center; gap: 12px; }
 .topo h1 { font-size: 18px; flex: 1; }
 .topo .marca { display: flex; align-items: center; gap: 8px; text-decoration: none; color: inherit; font-weight: 600; }
@@ -36,7 +36,7 @@ img { display: block; max-width: 100%; }
   .lateral a.item:hover { background: var(--fundo); }
   .lateral a.item[aria-current="page"] { background: var(--vinho-claro); color: var(--vinho); }
   .lateral .rodape-lateral { margin-top: auto; display: grid; gap: 8px; font-size: 13px; }
-  .principal { padding-bottom: 100px; }
+  .principal { padding-bottom: calc(40px + var(--barra-alt, 0px)); }
   .topo .marca { display: none; }
 }
 
@@ -47,6 +47,19 @@ img { display: block; max-width: 100%; }
 .publicar .btn { white-space: nowrap; }
 @media (min-width: 960px) { .publicar { left: 264px; right: 24px; bottom: 20px; } }
 .publicar.ok { background: var(--verde); }
+/* celular: texto em cima, botões embaixo (o botão Publicar ocupa a largura toda) */
+@media (max-width: 639px) {
+  .publicar { flex-wrap: wrap; row-gap: 8px; }
+  .publicar p { flex: 1 1 100%; }
+  .publicar p small { display: inline; margin-left: 4px; }
+  .publicar p small::before { content: "· "; }
+  .publicar [data-acao="publicar"] { flex: 1; }
+}
+/* "Concluir edição" é secundário: o único botão cheio da tela é o Publicar */
+.btn.btn-concluir { border-color: var(--vinho); color: var(--vinho); }
+.btn.btn-concluir:hover { background: var(--vinho-claro); }
+.fim-edicao { text-align: right; margin-top: 8px; }
+@media (max-width: 639px) { .fim-edicao { text-align: left; } }
 
 /* Botões e campos */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 42px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--linha); background: var(--papel); font-weight: 600; font-size: 14px; text-decoration: none; color: var(--tinta); }
