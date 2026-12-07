@@ -33,7 +33,7 @@ await cp(path.join(RAIZ, 'audio'), path.join(DIST, 'audio-loja'), { recursive: t
 // Versão dos arquivos (evita que o celular do cliente use CSS/JS antigos)
 const hashDe = async (f) => createHash('sha1').update(await readFile(path.join(DIST, f))).digest('hex').slice(0, 8);
 const V = {};
-for (const f of ['css/loja.css', 'css/pedido.css', 'js/loja.js', 'js/nucleo.js', 'js/paginas.js', 'js/musica.js', 'js/efeitos.js', 'js/pedido.js']) V[f] = await hashDe(f);
+for (const f of ['css/loja.css', 'css/pedido.css', 'js/loja.js', 'js/nucleo.js', 'js/paginas.js', 'js/musica.js', 'js/efeitos.js', 'js/pedido.js', 'js/movimento.js']) V[f] = await hashDe(f);
 const dadosJson = JSON.stringify(publico);
 await writeFile(path.join(DIST, 'dados.json'), dadosJson);
 
@@ -68,6 +68,7 @@ ${canonico && URL_SITE ? `<meta property="og:url" content="${esc(canonico)}">` :
 <link rel="stylesheet" href="${BASE}css/loja.css?v=${V['css/loja.css']}">
 ${extraHead}
 <script type="module" src="${BASE}js/loja.js?v=${V['js/loja.js']}"></script>
+<script type="module" src="${BASE}js/movimento.js?v=${V['js/movimento.js']}"></script>
 </head>
 <body class="${classe}${temaBuild ? ` tema-${temaBuild}` : ''}" data-montado="${ativas.map((c) => c.id).join(',')}">
 ${sprite}
