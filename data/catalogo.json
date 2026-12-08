@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-08T17:47:14.164Z",
+  "atualizadoEm": "2026-12-08T18:39:17.824Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -65,6 +65,56 @@
     }
   ],
   "produtos": [
+    {
+      "id": "produto-48eca76a-d9a1-490a-a7f4-8a6ea3db6f1b",
+      "ref": "110",
+      "nome": "Laço tirinha coração ",
+      "slug": "laco-tirinha-coracao-2",
+      "descricao": "",
+      "preco": 4,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxf1lv26-1d550790",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxf1lv26-1d550790.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-08T18:38:24.196Z"
+    },
+    {
+      "id": "produto-07a3fd75-6c19-4bba-83a1-81e2a2899a0e",
+      "ref": "109",
+      "nome": "Laço tirinha coração ",
+      "slug": "laco-tirinha-coracao",
+      "descricao": "",
+      "preco": 4,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxf1lbbb-c1b72bf5",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxf1lbbb-c1b72bf5.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-08T18:37:18.456Z"
+    },
     {
       "id": "produto-334da34e-e6cb-4f09-b97c-698bc0770d33",
       "ref": "108",
@@ -558,7 +608,7 @@
           "original": "fmwxagrqn-34dabc60.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -583,7 +633,7 @@
           "original": "fmwxafi0f-b089cc79.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -633,7 +683,7 @@
           "original": "fmwxabddy-9efc1f33.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -733,7 +783,7 @@
           "original": "fmwx9ycp5-cbd430d5.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -758,7 +808,7 @@
           "original": "fmwx9s5px-76389567.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -783,7 +833,7 @@
           "original": "fmwx9p9c3-aab589e6.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -958,7 +1008,7 @@
           "original": "fmwma1jeu-cd49a146.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -1033,7 +1083,7 @@
           "original": "fmwm9xra7-34e2bc4a.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -1058,7 +1108,7 @@
           "original": "fmwm8xok9-98410b42.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -1083,7 +1133,7 @@
           "original": "fmwm8w5ey-e0acca8d.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -1108,7 +1158,7 @@
           "original": "fmwm8vdmy-e5cf8c21.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -1133,7 +1183,7 @@
           "original": "fmwm8ubjl-0c3bc441.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -1340,7 +1390,7 @@
           "original": "fmwm95uyz-a6c63779.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": true,
@@ -1954,7 +2004,7 @@
           "original": "p001-3-a7cc21.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": true,
       "esgotado": true,
@@ -2000,7 +2050,7 @@
           "original": "p002-4-961cea.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": true,
       "esgotado": true,
@@ -2035,7 +2085,7 @@
       "visivel": true,
       "destaque": false,
       "novidade": true,
-      "esgotado": true,
+      "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-17T00:00:00.000Z"
     },
@@ -2497,7 +2547,7 @@
       "visivel": true,
       "destaque": true,
       "novidade": false,
-      "esgotado": true,
+      "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-17T00:00:00.000Z"
     },
@@ -3151,7 +3201,9 @@
         "produto-c2fdb959-6ad1-4082-97f1-7100289f3805",
         "produto-6f3cad8c-2203-4111-9b3a-d3f6c34e1224",
         "produto-1d19af75-8120-4ed8-abc5-f87230e76896",
-        "produto-334da34e-e6cb-4f09-b97c-698bc0770d33"
+        "produto-334da34e-e6cb-4f09-b97c-698bc0770d33",
+        "produto-07a3fd75-6c19-4bba-83a1-81e2a2899a0e",
+        "produto-48eca76a-d9a1-490a-a7f4-8a6ea3db6f1b"
       ],
       "musica": {
         "ativa": true,
