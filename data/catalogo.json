@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-08T18:48:28.845Z",
+  "atualizadoEm": "2026-12-08T18:49:07.399Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -65,6 +65,31 @@
     }
   ],
   "produtos": [
+    {
+      "id": "produto-25342946-70df-45f7-845d-ed25ef79c715",
+      "ref": "111",
+      "nome": "Laço tirinha",
+      "slug": "laco-tirinha",
+      "descricao": "",
+      "preco": 4,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxf1z0wy-77442607",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxf1z0wy-77442607.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-08T18:48:41.493Z"
+    },
     {
       "id": "produto-48eca76a-d9a1-490a-a7f4-8a6ea3db6f1b",
       "ref": "110",
@@ -383,7 +408,7 @@
           "original": "fmx6axhmb-a5771c93.jpg"
         }
       ],
-      "visivel": true,
+      "visivel": false,
       "destaque": false,
       "novidade": false,
       "esgotado": false,
@@ -3144,7 +3169,8 @@
         "produto-2d61dc42-a152-41bf-ad15-ab2651d3043c",
         "produto-78d0f689-3bf4-4e93-aebc-0de8b6835f09",
         "produto-f1ed1393-7fde-40cd-a24f-fe5262ae19d1",
-        "produto-537ec8e1-82a4-4172-af54-6238c1f1db03"
+        "produto-537ec8e1-82a4-4172-af54-6238c1f1db03",
+        "produto-25342946-70df-45f7-845d-ed25ef79c715"
       ],
       "musica": {
         "ativa": true,
