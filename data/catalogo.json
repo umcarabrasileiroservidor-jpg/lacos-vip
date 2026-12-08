@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-08T17:41:46.636Z",
+  "atualizadoEm": "2026-12-08T17:47:14.164Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -65,6 +65,31 @@
     }
   ],
   "produtos": [
+    {
+      "id": "produto-334da34e-e6cb-4f09-b97c-698bc0770d33",
+      "ref": "108",
+      "nome": "Lacinhos dourados ( branco e marfim)",
+      "slug": "lacinhos-dourados-branco-e-marfim",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxezqzk5-48138f13",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxezqzk5-48138f13.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-08T17:43:47.642Z"
+    },
     {
       "id": "produto-1d19af75-8120-4ed8-abc5-f87230e76896",
       "ref": "107",
@@ -3125,7 +3150,8 @@
         "produto-43ca1081-93f8-4848-8941-fdc28231a420",
         "produto-c2fdb959-6ad1-4082-97f1-7100289f3805",
         "produto-6f3cad8c-2203-4111-9b3a-d3f6c34e1224",
-        "produto-1d19af75-8120-4ed8-abc5-f87230e76896"
+        "produto-1d19af75-8120-4ed8-abc5-f87230e76896",
+        "produto-334da34e-e6cb-4f09-b97c-698bc0770d33"
       ],
       "musica": {
         "ativa": true,
