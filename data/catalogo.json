@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-08T18:39:17.824Z",
+  "atualizadoEm": "2026-12-08T18:47:54.443Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -76,11 +76,11 @@
       "categoria": "lacos",
       "fotos": [
         {
-          "id": "fmxf1lv26-1d550790",
+          "id": "fmxf1xdk3-5111e3da",
           "w": 3024,
           "h": 4032,
           "ext": "jpg",
-          "original": "fmxf1lv26-1d550790.jpg"
+          "original": "fmxf1xdk3-5111e3da.jpg"
         }
       ],
       "visivel": true,
@@ -101,11 +101,11 @@
       "categoria": "lacos",
       "fotos": [
         {
-          "id": "fmxf1lbbb-c1b72bf5",
+          "id": "fmxf1xn1s-570534bd",
           "w": 3024,
           "h": 4032,
           "ext": "jpg",
-          "original": "fmxf1lbbb-c1b72bf5.jpg"
+          "original": "fmxf1xn1s-570534bd.jpg"
         }
       ],
       "visivel": true,
