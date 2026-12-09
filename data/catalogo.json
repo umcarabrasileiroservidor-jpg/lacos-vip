@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-08T18:49:07.399Z",
+  "atualizadoEm": "2026-12-09T13:50:20.708Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -65,6 +65,31 @@
     }
   ],
   "produtos": [
+    {
+      "id": "produto-1ae10014-6489-44fb-ac16-5ebf67a4253f",
+      "ref": "112",
+      "nome": "Laço voal",
+      "slug": "laco-voal",
+      "descricao": "",
+      "preco": 4,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxg6qpju-284e4102",
+          "w": 4032,
+          "h": 3024,
+          "ext": "jpg",
+          "original": "fmxg6qpju-284e4102.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": true,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-09T13:42:43.196Z"
+    },
     {
       "id": "produto-25342946-70df-45f7-845d-ed25ef79c715",
       "ref": "111",
@@ -3095,7 +3120,8 @@
           "produto-19de95ff-a305-49ee-b380-b8fc23c9a7df",
           "produto-3c6e4dd2-301b-4dca-9b2b-d4e65023af08",
           "produto-d349923d-ffe1-4fe6-a929-126c9bff8643",
-          "produto-8a4070e3-959a-4fd1-8f14-9fedd8e911c4"
+          "produto-8a4070e3-959a-4fd1-8f14-9fedd8e911c4",
+          "produto-1ae10014-6489-44fb-ac16-5ebf67a4253f"
         ]
       },
       {
