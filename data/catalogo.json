@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-09T13:59:05.624Z",
+  "atualizadoEm": "2026-12-10T00:29:33.905Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -66,6 +66,31 @@
   ],
   "produtos": [
     {
+      "id": "produto-21e41586-4990-45cd-b6ef-422e653991c5",
+      "ref": "114",
+      "nome": "Faixinhas RN",
+      "slug": "faixinhas-rn",
+      "descricao": "",
+      "preco": 3.33,
+      "unidade": "unidade",
+      "categoria": "faixinhas",
+      "fotos": [
+        {
+          "id": "fmxgtkny3-9511ecd5",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxgtkny3-9511ecd5.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": true,
+      "novidade": true,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-10T00:28:38.601Z"
+    },
+    {
       "id": "produto-66261ab6-1090-458e-a5a7-5d70ae6a346c",
       "ref": "113",
       "nome": "Laço encanto",
@@ -84,7 +109,7 @@
         }
       ],
       "visivel": true,
-      "destaque": false,
+      "destaque": true,
       "novidade": true,
       "esgotado": false,
       "somenteCampanha": false,
@@ -109,7 +134,7 @@
         }
       ],
       "visivel": true,
-      "destaque": false,
+      "destaque": true,
       "novidade": true,
       "esgotado": false,
       "somenteCampanha": false,
@@ -134,8 +159,8 @@
         }
       ],
       "visivel": true,
-      "destaque": false,
-      "novidade": false,
+      "destaque": true,
+      "novidade": true,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-12-08T18:48:41.493Z"
@@ -159,8 +184,8 @@
         }
       ],
       "visivel": true,
-      "destaque": false,
-      "novidade": false,
+      "destaque": true,
+      "novidade": true,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-12-08T18:38:24.196Z"
@@ -184,8 +209,8 @@
         }
       ],
       "visivel": true,
-      "destaque": false,
-      "novidade": false,
+      "destaque": true,
+      "novidade": true,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-12-08T18:37:18.456Z"
@@ -3147,7 +3172,11 @@
           "produto-d349923d-ffe1-4fe6-a929-126c9bff8643",
           "produto-8a4070e3-959a-4fd1-8f14-9fedd8e911c4",
           "produto-1ae10014-6489-44fb-ac16-5ebf67a4253f",
-          "produto-66261ab6-1090-458e-a5a7-5d70ae6a346c"
+          "produto-66261ab6-1090-458e-a5a7-5d70ae6a346c",
+          "produto-25342946-70df-45f7-845d-ed25ef79c715",
+          "produto-48eca76a-d9a1-490a-a7f4-8a6ea3db6f1b",
+          "produto-07a3fd75-6c19-4bba-83a1-81e2a2899a0e",
+          "produto-21e41586-4990-45cd-b6ef-422e653991c5"
         ]
       },
       {
@@ -3161,7 +3190,13 @@
           "produto-8b7f6316-84dc-4f16-81d6-8e2d6c6033bb",
           "produto-eab79033-2787-47ff-ad33-373d6fffc565",
           "produto-28",
-          "produto-30"
+          "produto-30",
+          "produto-66261ab6-1090-458e-a5a7-5d70ae6a346c",
+          "produto-1ae10014-6489-44fb-ac16-5ebf67a4253f",
+          "produto-25342946-70df-45f7-845d-ed25ef79c715",
+          "produto-48eca76a-d9a1-490a-a7f4-8a6ea3db6f1b",
+          "produto-07a3fd75-6c19-4bba-83a1-81e2a2899a0e",
+          "produto-21e41586-4990-45cd-b6ef-422e653991c5"
         ]
       },
       {
