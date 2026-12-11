@@ -495,7 +495,7 @@ function telaCampanha(id) {
   <div class="cartao"><h2>Textos e banner</h2>
     <div class="grade-2">${campo(A, 'nome', 'Nome da campanha', c.nome)}
       <label class="campo"><span>Estilo visual</span><select data-alvo="${A}" data-campo="tema" data-rerender>${[['natal', 'Natal (vermelho, verde e dourado)'], ['reveillon', 'Réveillon (branco e dourado)'], ['padrao', 'Cores normais da loja']].map(([v, n]) => `<option value="${v}" ${c.tema === v ? 'selected' : ''}>${n}</option>`).join('')}</select></label></div>
-    ${campo(A, 'faixaTopo', 'Faixa no topo do site', c.faixaTopo, { ph: 'Ex.: Especial de Natal • Pedido mínimo R$ 150' })}
+    ${campo(A, 'faixaTopo', 'Faixa no topo do site', c.faixaTopo, { ph: 'Ex.: Especial de Natal • Pedido mínimo R$ 200' })}
     <div class="grade-2">${campo(A, 'banner.titulo', 'Título do banner', c.banner?.titulo)}${campo(A, 'banner.botao', 'Texto do botão', c.banner?.botao)}</div>
     ${campo(A, 'banner.texto', 'Texto do banner', c.banner?.texto, { tipo: 'textarea' })}
     <div class="grade-2">${campo(A, 'titulo', 'Título da área de produtos', c.titulo)}${campo(A, 'subtitulo', 'Subtítulo da área de produtos', c.subtitulo)}</div>
