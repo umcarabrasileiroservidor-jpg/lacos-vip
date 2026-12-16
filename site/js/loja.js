@@ -349,6 +349,7 @@ function prepararProduto() {
 
 // ---------- escolha de cores (página do produto) ----------
 let escolhaCores = {}; // idCor -> quantidade escolhida (ainda não adicionada)
+let corVista = ''; // última cor tocada
 const produtoDaPagina = () => PRODUTOS.get($('[data-produto]')?.dataset.produto);
 
 function mostrarEscolhaCores() {
@@ -387,8 +388,10 @@ function verCor(idCor) {
   const cor = coresDoProduto(p).find((c) => c.id === idCor);
   const i = cor?.f ? p.fotos.indexOf(cor.f) : -1;
   $$('[data-cor]').forEach((el) => el.classList.toggle('vendo', el.dataset.cor === idCor));
+  corVista = idCor;
   const palco = $('[data-galeria]');
   if (i < 0 || !palco) return;
+  corDaFotoAtual();
   palco.scrollTo({ left: palco.clientWidth * i, behavior: 'smooth' });
   const r = palco.getBoundingClientRect();
   if (r.bottom < 80 || r.top > innerHeight - 80) palco.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -401,7 +404,9 @@ function corDaFotoAtual() {
   const rotulo = $('[data-galeria-cor]');
   if (!p || !palco || !rotulo) return;
   const f = p.fotos[Math.round(palco.scrollLeft / palco.clientWidth)];
-  const cor = f && coresDoProduto(p).find((c) => c.foto === f.id);
+  // a mesma foto pode servir para várias cores (ex.: foto única sortida): aí vale a cor que o cliente tocou
+  const daFoto = f ? coresDoProduto(p).filter((c) => c.foto === f.id) : [];
+  const cor = daFoto.find((c) => c.id === corVista) || (daFoto.length === 1 ? daFoto[0] : null);
   rotulo.hidden = !cor;
   if (cor) rotulo.textContent = `Cor: ${cor.nome}`;
 }

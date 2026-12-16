@@ -384,9 +384,9 @@ function cartaoCores(p) {
     <div class="linha-botoes">
       <label class="btn btn-p">📷 Enviar fotos das cores<input type="file" accept="image/*" multiple hidden data-enviar-cores="${p.id}"></label>
       ${semCor.length ? `<button class="btn" data-acao="cores-das-fotos" data-id="${p.id}">Criar 1 cor para cada foto (${semCor.length})</button>` : ''}
-      <button class="btn" data-acao="cor-nova" data-id="${p.id}">＋ Cor sem foto</button>
+      <button class="btn" data-acao="cor-nova" data-id="${p.id}">＋ Adicionar cor</button>
     </div>
-    <p class="ajuda">Dica: envie uma foto de cada cor (pode escolher várias de uma vez) e depois escreva o nome de cada uma. As fotos das cores também aparecem na galeria do produto.</p>`}
+    <p class="ajuda">Dica: envie uma foto de cada cor (pode escolher várias de uma vez) e depois escreva o nome de cada uma. Se tiver só uma foto com todas as cores, use <b>＋ Adicionar cor</b> para cada cor: a foto é opcional e a mesma foto pode servir para várias cores.</p>`}
   </div>`;
 }
 function novaCor(p, foto = null) {
