@@ -58,6 +58,7 @@ Tudo o que você muda fica como **rascunho** até apertar **Publicar no site** n
 - **＋ Novo produto:** preencha nome, preço, “vendido por” (unidade, par, kit com 3…), categoria e fotos.
 - **Fotos:** envie quantas quiser. A primeira é a **capa**. Use ← → para mudar a ordem, **Capa** para trocar a capa, ou arraste no computador. O original fica guardado e o site usa versões leves automaticamente.
 - A etiqueta **“baixa resolução”** marca fotos pequenas que valem a pena trocar por uma maior.
+- **Cores (opcional):** para um anúncio com várias cores, ligue **“Este produto tem várias cores”**. Toque em **📷 Enviar fotos das cores** (pode escolher várias fotos de uma vez: cada foto vira uma cor) ou em **Criar 1 cor para cada foto**, e escreva o nome de cada cor. Toque na miniatura de uma cor para trocar a foto dela. No site, o anúncio mostra as bolinhas das cores; na página do produto o cliente toca na cor para ver a foto e escolhe a quantidade de cada uma. No pedido do WhatsApp sai uma linha por cor (ex.: “3× Cor: Rosa”). Produtos sem essa opção continuam iguais.
 - Botões rápidos na lista: **Visível · Destaque · Novidade · Esgotado**.
 - **Esgotado:** o produto continua aparecendo, no fim da lista, mas não pode ser pedido.
 - **Excluir:** o produto vai para a **lixeira** (Backup › Lixeira), de onde pode ser restaurado.

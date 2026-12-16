@@ -2,7 +2,7 @@
 // e pelo navegador (para aplicar campanhas conforme a data, sem precisar republicar).
 import {
   esc, dinheiro, icone, cartaoProduto, produtoVisivel, produtosDaSecao, produtosDaCampanha,
-  ordenarDisponiveis, urlFoto, srcsetFoto, urlProduto, precoUnidade, linkWhats,
+  ordenarDisponiveis, urlFoto, srcsetFoto, urlProduto, precoUnidade, linkWhats, coresDoProduto,
 } from './nucleo.js';
 
 const decoracao = {
@@ -238,6 +238,7 @@ export function renderProduto(p, dados, ctx) {
   const { base, ativas } = ctx;
   const cat = dados.categorias.find((c) => c.id === p.categoria);
   const fotos = p.fotos;
+  const cores = coresDoProduto(p);
   const relacionados = ordenarDisponiveis(dados.produtos.filter((x) => x.id !== p.id && x.categoria === p.categoria && produtoVisivel(x, ativas))).slice(0, 8);
   const msg = `Olá! Tenho interesse neste produto do catálogo Laços VIP:\n• ${p.nome} — REF ${p.ref} (${dinheiro(p.preco)} ${precoUnidade(p)})`;
   return `<nav class="migalhas" aria-label="Você está em"><a href="${base}">Início</a><span>›</span>${cat ? `<a href="${base}#produtos" data-ir-categoria="${esc(cat.id)}">${esc(cat.nome)}</a><span>›</span>` : ''}<span aria-current="page">${esc(p.nome)}</span></nav>
@@ -246,6 +247,7 @@ export function renderProduto(p, dados, ctx) {
     <div class="galeria-palco" data-galeria>${fotos.map((f, i) => `<button type="button" class="galeria-foto" data-zoom="${i}" aria-label="Ampliar foto ${i + 1}">
       <img src="${urlFoto(base, f, 1600)}" srcset="${srcsetFoto(base, f)}" sizes="(min-width: 900px) 50vw, 100vw" width="${f.w}" height="${f.h}" alt="${esc(p.nome)} — foto ${i + 1}" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}></button>`).join('') || `<div class="sem-foto grande">${icone('laco')}</div>`}</div>
     ${fotos.length > 1 ? `<div class="miniaturas" role="tablist" aria-label="Fotos">${fotos.map((f, i) => `<button type="button" role="tab" aria-selected="${i === 0}" data-mini="${i}" aria-label="Foto ${i + 1}"><img src="${urlFoto(base, f, 400)}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}
+    ${cores.length ? '<p class="galeria-cor" data-galeria-cor hidden></p>' : ''}
     ${fotos.length ? `<p class="dica">${icone('zoom')} Toque na foto para ampliar</p>` : ''}
   </div>
   <div class="produto-info">
@@ -254,7 +256,7 @@ export function renderProduto(p, dados, ctx) {
     <div class="selos-linha">${p.esgotado ? '<span class="selo selo-esgotado">Esgotado</span>' : ''}${p.novidade ? '<span class="selo selo-novo">Novidade</span>' : ''}</div>
     <p class="preco preco-grande"><strong>${dinheiro(p.preco)}</strong> <span>${esc(precoUnidade(p))}</span></p>
     ${p.descricao ? `<div class="descricao">${esc(p.descricao).replace(/\n/g, '<br>')}</div>` : ''}
-    ${p.esgotado ? '<p class="aviso">Este produto está esgotado no momento. Fale conosco para saber quando volta.</p>' : `
+    ${p.esgotado ? '<p class="aviso">Este produto está esgotado no momento. Fale conosco para saber quando volta.</p>' : cores.length ? escolhaDeCores(p, cores, base) : `
     <div class="comprar">
       <div class="qtd" data-qtd-produto>
         <button type="button" data-qtd="-1" aria-label="Diminuir">${icone('menos')}</button>
@@ -272,6 +274,24 @@ export function renderProduto(p, dados, ctx) {
   </div>
 </article>
 ${relacionados.length ? `<section class="secao"><div class="secao-topo"><div><p class="sobretitulo">Combina com você</p><h2>Mais ${esc(cat ? cat.nome.toLowerCase() : 'produtos')}</h2></div></div>${carrossel(relacionados, ctx, 'Produtos relacionados')}</section>` : ''}`;
+}
+
+/** Lista de cores da página do produto: foto, nome e quantidade de cada cor. */
+function escolhaDeCores(p, cores, base) {
+  return `
+    <section class="escolher-cores" data-cores aria-labelledby="titulo-cores">
+      <h2 id="titulo-cores">Escolha as cores <span>${cores.length} cores disponíveis</span></h2>
+      <p class="cores-dica">Toque na foto para ver a cor. Use <b>+</b> e <b>−</b> para escolher quantas quer de cada uma.</p>
+      <ul class="cores-lista">${cores.map((c) => `
+        <li class="cor" data-cor="${esc(c.id)}">
+          <button type="button" class="cor-foto" data-ver-cor="${esc(c.id)}" aria-label="Ver foto da cor ${esc(c.nome)}">${c.f ? `<img src="${urlFoto(base, c.f, 400)}" alt="" loading="lazy" decoding="async">` : `<i>${esc(c.nome.slice(0, 1))}</i>`}</button>
+          <button type="button" class="cor-nome" data-ver-cor="${esc(c.id)}">${esc(c.nome)}<small data-cor-no-pedido="${esc(c.id)}"></small></button>
+          <div class="passo-qtd" role="group" aria-label="Quantidade da cor ${esc(c.nome)}"><button type="button" data-cor-passo="-1" data-cor-id="${esc(c.id)}" aria-label="Menos ${esc(c.nome)}">${icone('menos')}</button><span data-cor-qtd="${esc(c.id)}" aria-live="polite">0</span><button type="button" data-cor-passo="1" data-cor-id="${esc(c.id)}" aria-label="Mais ${esc(c.nome)}">${icone('mais')}</button></div>
+        </li>`).join('')}
+      </ul>
+      <p class="cores-resumo" data-cores-resumo>Escolha a quantidade de pelo menos uma cor.</p>
+      <button type="button" class="btn btn-primario btn-grande" data-add-cores="${esc(p.id)}" disabled>${icone('sacola')}<span>Adicionar ao pedido</span></button>
+    </section>`;
 }
 
 export function renderRodape(dados, base) {

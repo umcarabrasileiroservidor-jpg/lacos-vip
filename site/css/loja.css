@@ -538,3 +538,37 @@ body.tema-reveillon .fita { --fita-fundo: #1F1A14; --fita-texto: #F3DFA8; --fita
   .fita-trilho { animation: none; flex-wrap: wrap; width: auto; justify-content: center; }
   .fita-trilho > :nth-child(n + 15) { display: none; }
 }
+
+/* ===== Cores (variações do produto) ===== */
+.card-cores { display: flex; align-items: center; gap: 6px; margin: -2px 0 6px; font-size: 11.5px; font-weight: 600; color: var(--vinho); }
+.card-cores .bolinhas { display: flex; }
+.card-cores .bolinhas > * { width: 22px; height: 22px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--linha); background: var(--areia); margin-left: -6px; display: grid; place-items: center; font-size: 10px; font-style: normal; font-weight: 700; color: var(--vinho); }
+.card-cores .bolinhas > :first-child { margin-left: 0; }
+.card-cores .bolinhas b { background: var(--vinho-claro); font-size: 9.5px; }
+
+@media (max-width: 899px) { .galeria { position: relative; } } /* no computador ela já é sticky (também serve de referência) */
+.galeria-cor { position: absolute; top: 12px; left: 12px; margin: 0; background: rgba(255, 255, 255, .94); color: var(--vinho); font-weight: 700; font-size: 13px; padding: 6px 12px; border-radius: 999px; box-shadow: 0 2px 10px rgba(0, 0, 0, .12); pointer-events: none; }
+@media (max-width: 699px) { .galeria-cor { left: 0; } }
+
+.escolher-cores { margin: 18px 0 14px; padding: 16px; border: 1.5px solid var(--linha); border-radius: var(--raio); background: #fff; }
+.escolher-cores h2 { font-size: 17px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.escolher-cores h2 span { font-size: 12px; font-weight: 600; color: #fff; background: var(--vinho); padding: 3px 10px; border-radius: 999px; }
+.cores-dica { margin: 6px 0 10px; font-size: 13px; color: var(--suave); }
+.cores-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.cor { display: grid; grid-template-columns: 56px 1fr auto; gap: 10px; align-items: center; padding: 6px; border-radius: 14px; border: 1.5px solid var(--linha); transition: border-color .15s, background .15s; }
+.cor.vendo { border-color: var(--rose); }
+.cor.escolhida { border-color: var(--vinho); background: var(--vinho-claro); }
+.cor-foto { width: 56px; height: 56px; padding: 0; border: 0; border-radius: 10px; overflow: hidden; background: var(--areia); display: grid; place-items: center; }
+.cor-foto img { width: 100%; height: 100%; object-fit: cover; }
+.cor-foto i { font-style: normal; font-weight: 700; color: var(--vinho); font-size: 20px; }
+.cor-nome { text-align: left; background: none; border: 0; padding: 0; font-weight: 600; font-size: 14.5px; line-height: 1.25; }
+.cor-nome small { display: block; font-size: 11.5px; font-weight: 600; color: var(--verde-whats); }
+.cor .passo-qtd { height: 38px; min-width: 112px; }
+.cor .passo-qtd button { width: 38px; }
+.cores-resumo { margin: 12px 0 10px; font-size: 14px; text-align: center; color: var(--suave); }
+.cores-resumo b { color: var(--vinho); }
+.escolher-cores .btn-grande { width: 100%; }
+.escolher-cores .btn-grande:disabled { opacity: .55; cursor: not-allowed; }
+.escolher-cores + .btn-whats { margin-top: 0; }
+.item .item-cor { color: var(--tinta); }
+.item .item-cor b { color: var(--vinho); }

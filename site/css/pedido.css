@@ -38,3 +38,4 @@
   .faixa, .topo, .rodape, .barra-pedido, .pr-marca input { display: none !important; }
   .pr-item { break-inside: avoid; box-shadow: none; opacity: 1 !important; }
 }
+.pr-cor { margin: 2px 0 6px; font-size: 15px; } .pr-cor b { color: var(--vinho); background: var(--vinho-claro); padding: 2px 10px; border-radius: 999px; }

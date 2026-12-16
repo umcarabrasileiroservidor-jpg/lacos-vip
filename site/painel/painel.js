@@ -56,6 +56,7 @@ function alvo(nome) {
   if (tipo === 'hero') return E.dados.inicio.hero;
   if (tipo === 'aparencia') return E.dados.aparencia;
   if (tipo === 'produto') return produto(id);
+  if (tipo === 'cor') { const [, pid, cid] = nome.split(':'); return (produto(pid)?.cores || []).find((c) => c.id === cid); }
   if (tipo === 'categoria') return E.dados.categorias.find((c) => c.id === id);
   if (tipo === 'secao') return secao(id);
   if (tipo === 'banner') return E.dados.inicio.banners.find((b) => b.id === id);
@@ -89,6 +90,11 @@ function validar() {
     if (!p.nome.trim()) erros.push(`Um produto (REF ${p.ref}) está sem nome.`);
     if (!(p.preco > 0)) erros.push(`“${p.nome || 'REF ' + p.ref}” está sem preço.`);
     if (!E.dados.categorias.some((c) => c.id === p.categoria)) erros.push(`“${p.nome}” está sem categoria.`);
+    if (p.temCores) {
+      const cores = p.cores || [];
+      if (!cores.length) erros.push(`“${p.nome}” está marcado “com cores”, mas nenhuma cor foi cadastrada (ou desligue a opção).`);
+      if (cores.some((c) => !String(c.nome || '').trim())) erros.push(`“${p.nome}” tem cor sem nome. Escreva o nome de cada cor.`);
+    }
   }
   for (const c of E.dados.campanhas) if (c.estado === 'programada' && (!c.inicio || !c.fim || c.inicio > c.fim)) erros.push(`A campanha “${c.nome}” está programada, mas as datas estão incompletas ou invertidas.`);
   if (!String(E.dados.loja.whatsapp).replace(/\D/g, '')) erros.push('O número de WhatsApp da loja está vazio.');
@@ -299,7 +305,7 @@ function telaProdutos() {
     <div class="ordem">${filtrando ? '' : `<button data-acao="prod-mover" data-i="${i}" data-d="-1" aria-label="Subir ${esc(p.nome)}" ${i === 0 ? 'disabled' : ''}>↑</button><button data-acao="prod-mover" data-i="${i}" data-d="1" aria-label="Descer ${esc(p.nome)}" ${i === total - 1 ? 'disabled' : ''}>↓</button>`}</div>
     <a href="#/produto/${encodeURIComponent(p.id)}">${imgFoto(p.fotos[0], 400, p.nome)}</a>
     <div class="info"><h3><a href="#/produto/${encodeURIComponent(p.id)}" style="color:inherit;text-decoration:none">${esc(p.nome || '(sem nome)')}</a></h3>
-      <p>REF ${esc(p.ref)} · ${esc(catNome(p.categoria))} · <b>${dinheiro(p.preco)}</b> ${esc(p.unidade ? '/ ' + p.unidade : '')} · ${p.fotos.length} foto(s)</p>
+      <p>REF ${esc(p.ref)} · ${esc(catNome(p.categoria))} · <b>${dinheiro(p.preco)}</b> ${esc(p.unidade ? '/ ' + p.unidade : '')} · ${p.fotos.length} foto(s)${p.temCores && p.cores?.length ? ` · <b>${p.cores.length} cores</b>` : ''}</p>
       <div class="etiquetas">
         <button class="etq" aria-pressed="${p.visivel}" data-acao="alternar" data-id="${p.id}" data-k="visivel">${p.visivel ? 'Visível' : 'Oculto'}</button>
         <button class="etq" aria-pressed="${des.has(p.id)}" data-acao="alternar" data-id="${p.id}" data-k="destaque">Destaque</button>
@@ -340,10 +346,11 @@ function telaProduto(id) {
   </div>
   <div class="cartao"><h2>Fotos</h2><p class="ajuda">A primeira foto é a capa. Envie quantas quiser (JPG ou PNG). O original fica guardado e o site usa versões leves automaticamente.</p>
     <div class="fotos">${p.fotos.map((f, i) => `<div class="foto${i === 0 ? ' capa' : ''}" draggable="true" data-arrastar-foto="${i}">${imgFoto(f, 400)}
-      ${i === 0 ? '<span class="selo-capa">Capa</span>' : ''}${Math.max(f.w, f.h) < 800 ? '<span class="baixa" title="Foto pequena: troque por uma maior quando puder">baixa resolução</span>' : ''}
+      ${i === 0 ? '<span class="selo-capa">Capa</span>' : ''}${p.temCores && (p.cores || []).some((c) => c.foto === f.id) ? `<span class="selo-cor">${esc((p.cores.find((c) => c.foto === f.id).nome || 'Cor sem nome'))}</span>` : ''}${Math.max(f.w, f.h) < 800 ? '<span class="baixa" title="Foto pequena: troque por uma maior quando puder">baixa resolução</span>' : ''}
       <div class="acoes-foto"><button data-acao="foto-mover" data-i="${i}" data-d="-1" aria-label="Mover para a esquerda" ${i === 0 ? 'disabled' : ''}>←</button>${i ? `<button class="btn-capa" data-acao="foto-capa" data-i="${i}">Capa</button>` : ''}<button data-acao="foto-remover" data-i="${i}" aria-label="Remover foto">🗑</button><button data-acao="foto-mover" data-i="${i}" data-d="1" aria-label="Mover para a direita" ${i === p.fotos.length - 1 ? 'disabled' : ''}>→</button></div></div>`).join('')}
       <label class="enviar-foto"><span class="mais">＋</span>Adicionar fotos<input type="file" accept="image/*" multiple data-enviar-fotos="${p.id}"></label></div>
   </div>
+  ${cartaoCores(p)}
   <div class="cartao"><h2>Exibição</h2>
     ${sw(A, 'visivel', 'Visível no catálogo', p.visivel, 'Desligado: o produto fica guardado, mas os clientes não veem.')}
     <label class="sw"><input type="checkbox" data-acao-check="destaque" data-id="${p.id}" ${des ? 'checked' : ''}><span class="trilho"></span><span>Destacar na página inicial</span></label>
@@ -359,6 +366,35 @@ function telaProduto(id) {
     <span class="linha-botoes"><button class="btn" data-acao="duplicar-produto" data-id="${p.id}">Duplicar</button>${p.visivel && p.slug ? `<a class="btn" href="../produto/${esc(p.slug)}/" target="_blank">Ver no site ↗</a>` : ''}<a class="btn btn-concluir" href="#/produtos">✓ Concluir edição</a></span>
   </div>
   <p class="ajuda fim-edicao">“Concluir edição” só volta para a lista. Para os clientes verem as mudanças, use <b>Publicar no site</b> na barra de baixo.</p>` };
+}
+
+/* ---------- Cores do produto ---------- */
+function cartaoCores(p) {
+  const A = `produto:${p.id}`;
+  const cores = p.cores || [];
+  const semCor = p.fotos.filter((f) => !cores.some((c) => c.foto === f.id));
+  return `<div class="cartao cartao-cores"><h2>Cores</h2>
+    ${sw(A, 'temCores', 'Este produto tem várias cores', p.temCores, 'O cliente vê as cores no anúncio, toca em cada uma para ver a foto e escolhe quantas quer de cada cor.', true)}
+    ${!p.temCores ? '' : `
+    <div class="lista-cores">${cores.map((c, i) => `<div class="linha-cor">
+      <button class="cor-foto" data-acao="cor-foto" data-id="${p.id}" data-cor="${c.id}" aria-label="Escolher foto da cor">${p.fotos.find((f) => f.id === c.foto) ? imgFoto(p.fotos.find((f) => f.id === c.foto), 400) : '<span>＋<br>foto</span>'}</button>
+      <label class="campo"><span>Cor ${i + 1}</span><input type="text" data-alvo="cor:${p.id}:${c.id}" data-campo="nome" value="${esc(c.nome)}" placeholder="Ex.: Rosa bebê" maxlength="40"></label>
+      <div class="acoes-cor"><button class="btn btn-ico btn-peq" data-acao="cor-mover" data-i="${i}" data-d="-1" aria-label="Subir" ${i === 0 ? 'disabled' : ''}>↑</button><button class="btn btn-ico btn-peq" data-acao="cor-mover" data-i="${i}" data-d="1" aria-label="Descer" ${i === cores.length - 1 ? 'disabled' : ''}>↓</button><button class="btn btn-ico btn-peq btn-perigo" data-acao="cor-remover" data-i="${i}" aria-label="Tirar esta cor">🗑</button></div>
+    </div>`).join('') || '<p class="vazio">Nenhuma cor ainda. Use os botões abaixo.</p>'}</div>
+    <div class="linha-botoes">
+      <label class="btn btn-p">📷 Enviar fotos das cores<input type="file" accept="image/*" multiple hidden data-enviar-cores="${p.id}"></label>
+      ${semCor.length ? `<button class="btn" data-acao="cores-das-fotos" data-id="${p.id}">Criar 1 cor para cada foto (${semCor.length})</button>` : ''}
+      <button class="btn" data-acao="cor-nova" data-id="${p.id}">＋ Cor sem foto</button>
+    </div>
+    <p class="ajuda">Dica: envie uma foto de cada cor (pode escolher várias de uma vez) e depois escreva o nome de cada uma. As fotos das cores também aparecem na galeria do produto.</p>`}
+  </div>`;
+}
+function novaCor(p, foto = null) {
+  p.cores ||= [];
+  const n = p.cores.reduce((m, c) => Math.max(m, Number(String(c.id).slice(1)) || 0), 0) + 1;
+  const c = { id: `c${n}`, nome: '', foto };
+  p.cores.push(c);
+  return c;
 }
 
 function proximaRef() {
@@ -631,6 +667,19 @@ const acoes = {
   'prod-mover': (b) => { moverEm(E.dados.produtos, Number(b.dataset.i), Number(b.dataset.d)); marcarSujo(); E.manterRolagem = true; render(); },
   'foto-mover': (b) => { const p = produto(rota().id); moverEm(p.fotos, Number(b.dataset.i), Number(b.dataset.d)); marcarSujo(); E.manterRolagem = true; render(); },
   'foto-capa': (b) => { const p = produto(rota().id); const [f] = p.fotos.splice(Number(b.dataset.i), 1); p.fotos.unshift(f); marcarSujo(); E.manterRolagem = true; render(); },
+  'cor-nova': (b) => { novaCor(produto(b.dataset.id)); marcarSujo(); E.manterRolagem = true; E.focar = '.linha-cor:last-child input'; render(); },
+  'cores-das-fotos': (b) => { const p = produto(b.dataset.id); for (const f of p.fotos) if (!(p.cores || []).some((c) => c.foto === f.id)) novaCor(p, f.id); marcarSujo(); E.manterRolagem = true; render(); toast('Cores criadas. Agora escreva o nome de cada uma.'); },
+  'cor-mover': (b) => { const p = produto(rota().id); moverEm(p.cores, Number(b.dataset.i), Number(b.dataset.d)); marcarSujo(); E.manterRolagem = true; render(); },
+  'cor-remover': async (b) => { const p = produto(rota().id); const c = p.cores[Number(b.dataset.i)]; if (!await confirmar('Tirar esta cor?', `A cor “${esc(c.nome || 'sem nome')}” sai da lista. A foto continua no produto (apague em Fotos se quiser).`, 'Tirar cor', true)) return; p.cores.splice(Number(b.dataset.i), 1); marcarSujo(); E.manterRolagem = true; render(); },
+  'cor-foto': (b) => {
+    const p = produto(b.dataset.id); const c = p.cores.find((x) => x.id === b.dataset.cor);
+    modal({ titulo: `Foto da cor ${c.nome ? `“${esc(c.nome)}”` : ''}`, corpo: `${p.fotos.length ? `<p class="ajuda">Toque na foto desta cor:</p><div class="fotos">${p.fotos.map((f, i) => `<button class="foto escolher-foto-cor${c.foto === f.id ? ' capa' : ''}" data-i="${i}">${imgFoto(f, 400)}</button>`).join('')}</div>` : ''}
+      <label class="btn" style="margin-top:12px">📷 Enviar foto nova<input type="file" accept="image/*" hidden data-enviar-foto-cor="${p.id}:${c.id}"></label>`,
+    botoes: [{ texto: 'Fechar' }], aoAbrir: (m) => {
+      m.addEventListener('click', (e) => { const x = e.target.closest('.escolher-foto-cor'); if (!x) return; c.foto = p.fotos[Number(x.dataset.i)].id; marcarSujo(); E.manterRolagem = true; render(); m.querySelector('[data-modal-botao]')?.click(); });
+      m.addEventListener('change', () => { m.querySelector('[data-modal-botao]')?.click(); });
+    } });
+  },
   'foto-remover': async (b) => { const p = produto(rota().id); if (!await confirmar('Remover foto?', 'A foto sai deste produto. Se precisar, ela pode ser recuperada pelo Histórico de versões.', 'Remover', true)) return; p.fotos.splice(Number(b.dataset.i), 1); marcarSujo(); E.manterRolagem = true; render(); },
   'nova-categoria': () => modal({ titulo: 'Nova categoria', corpo: '<label class="campo"><span>Nome</span><input type="text" data-nova-cat maxlength="40" placeholder="Ex.: Natal"></label>', botoes: [{ texto: 'Cancelar' }, { texto: 'Criar', primario: true, acao: (c) => {
     const nome = $('[data-nova-cat]', c).value.trim();
@@ -734,6 +783,8 @@ document.addEventListener('change', async (e) => {
     else alternar(p, el.dataset.acaoCheck);
     return;
   }
+  if (el.dataset.enviarCores) { const p = produto(el.dataset.enviarCores); await enviarFotos(el.files, (fs) => { p.fotos.push(...fs); fs.forEach((f) => novaCor(p, f.id)); }); E.focar = '.linha-cor input[value=""]'; render(); return; }
+  if (el.dataset.enviarFotoCor) { const [pid, cid] = el.dataset.enviarFotoCor.split(':'); const p = produto(pid); await enviarFotos([el.files[0]], ([f]) => { p.fotos.push(f); p.cores.find((c) => c.id === cid).foto = f.id; }); return; }
   if (el.dataset.enviarFotos) { const p = produto(el.dataset.enviarFotos); await enviarFotos(el.files, (fs) => p.fotos.push(...fs)); return; }
   if (el.dataset.enviarBanner) { const b = E.dados.inicio.banners.find((x) => x.id === el.dataset.enviarBanner); b._aberto = true; await enviarFotos([el.files[0]], ([f]) => { b.imagem = f; }); return; }
   if (el.dataset.enviarCampBanner) { const c = campanha(el.dataset.enviarCampBanner); await enviarFotos([el.files[0]], ([f]) => { c.banner.imagem = f; }); return; }
