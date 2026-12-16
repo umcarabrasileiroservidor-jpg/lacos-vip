@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-16T19:30:08.032Z",
+  "atualizadoEm": "2026-12-16T19:37:57.142Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -65,6 +65,49 @@
     }
   ],
   "produtos": [
+    {
+      "id": "produto-f5be9ca2-bd91-4334-a84b-b0e8a4c8e443",
+      "ref": "118",
+      "nome": "",
+      "slug": "",
+      "descricao": "",
+      "preco": 0,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:38:01.566Z",
+      "_novo": true
+    },
+    {
+      "id": "produto-755e15b3-34b0-4929-8f7b-6d44d1c4259d",
+      "ref": "117",
+      "nome": "Laço ",
+      "slug": "laco-3",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqj53d6-a03466f2",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqj53d6-a03466f2.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:34:51.537Z"
+    },
     {
       "id": "produto-b74fddb6-a57c-4e52-8e07-bc183444b561",
       "ref": "115",
