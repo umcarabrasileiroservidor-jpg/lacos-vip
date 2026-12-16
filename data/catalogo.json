@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-10T00:29:33.905Z",
+  "atualizadoEm": "2026-12-16T19:22:49.275Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -91,31 +91,6 @@
       "criadoEm": "2026-12-10T00:28:38.601Z"
     },
     {
-      "id": "produto-66261ab6-1090-458e-a5a7-5d70ae6a346c",
-      "ref": "113",
-      "nome": "Laço encanto",
-      "slug": "laco-encanto-2",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmxg6u6yt-122e858b",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmxg6u6yt-122e858b.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": true,
-      "novidade": true,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-09T13:52:45.292Z"
-    },
-    {
       "id": "produto-1ae10014-6489-44fb-ac16-5ebf67a4253f",
       "ref": "112",
       "nome": "Laço voal",
@@ -141,181 +116,6 @@
       "criadoEm": "2026-12-09T13:42:43.196Z"
     },
     {
-      "id": "produto-25342946-70df-45f7-845d-ed25ef79c715",
-      "ref": "111",
-      "nome": "Laço tirinha",
-      "slug": "laco-tirinha",
-      "descricao": "",
-      "preco": 4,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmxf1z0wy-77442607",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmxf1z0wy-77442607.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": true,
-      "novidade": true,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-08T18:48:41.493Z"
-    },
-    {
-      "id": "produto-48eca76a-d9a1-490a-a7f4-8a6ea3db6f1b",
-      "ref": "110",
-      "nome": "Laço tirinha coração ",
-      "slug": "laco-tirinha-coracao-2",
-      "descricao": "",
-      "preco": 4,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmxf1xdk3-5111e3da",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmxf1xdk3-5111e3da.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": true,
-      "novidade": true,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-08T18:38:24.196Z"
-    },
-    {
-      "id": "produto-07a3fd75-6c19-4bba-83a1-81e2a2899a0e",
-      "ref": "109",
-      "nome": "Laço tirinha coração ",
-      "slug": "laco-tirinha-coracao",
-      "descricao": "",
-      "preco": 4,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmxf1xn1s-570534bd",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmxf1xn1s-570534bd.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": true,
-      "novidade": true,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-08T18:37:18.456Z"
-    },
-    {
-      "id": "produto-334da34e-e6cb-4f09-b97c-698bc0770d33",
-      "ref": "108",
-      "nome": "Lacinhos dourados ( branco e marfim)",
-      "slug": "lacinhos-dourados-branco-e-marfim",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmxezqzk5-48138f13",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmxezqzk5-48138f13.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-08T17:43:47.642Z"
-    },
-    {
-      "id": "produto-1d19af75-8120-4ed8-abc5-f87230e76896",
-      "ref": "107",
-      "nome": "Laço colmeia ",
-      "slug": "laco-colmeia",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmxezj2d7-33f31bf3",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmxezj2d7-33f31bf3.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-08T17:39:50.607Z"
-    },
-    {
-      "id": "produto-6f3cad8c-2203-4111-9b3a-d3f6c34e1224",
-      "ref": "106",
-      "nome": "Lacinhos dourados com coração ",
-      "slug": "lacinhos-dourados-com-coracao",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmx6s8k61-7491e82a",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmx6s8k61-7491e82a.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-02T23:53:47.824Z"
-    },
-    {
-      "id": "produto-c2fdb959-6ad1-4082-97f1-7100289f3805",
-      "ref": "105",
-      "nome": "Lacinhos dourados ",
-      "slug": "lacinhos-dourados-2",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmx6s662v-7b6955f6",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmx6s662v-7b6955f6.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-02T23:51:28.929Z"
-    },
-    {
       "id": "produto-43ca1081-93f8-4848-8941-fdc28231a420",
       "ref": "104",
       "nome": "Laço de renda ",
@@ -339,106 +139,6 @@
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-12-02T23:46:33.438Z"
-    },
-    {
-      "id": "produto-537ec8e1-82a4-4172-af54-6238c1f1db03",
-      "ref": "103",
-      "nome": "Laço único ( pérola )",
-      "slug": "laco-unico-perola",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmx6bahzh-c2ed0d30",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmx6bahzh-c2ed0d30.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-02T15:59:40.269Z"
-    },
-    {
-      "id": "produto-f1ed1393-7fde-40cd-a24f-fe5262ae19d1",
-      "ref": "102",
-      "nome": "Laço único ( meia cana)",
-      "slug": "laco-unico-meia-cana",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmx6b9mhy-7da0563f",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmx6b9mhy-7da0563f.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-02T15:53:02.947Z"
-    },
-    {
-      "id": "produto-78d0f689-3bf4-4e93-aebc-0de8b6835f09",
-      "ref": "101",
-      "nome": "Laço 3 camadas coração (vermelho)",
-      "slug": "laco-3-camadas-coracao-vermelho",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmx6b16g6-400511d2",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmx6b16g6-400511d2.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-02T15:52:20.135Z"
-    },
-    {
-      "id": "produto-2d61dc42-a152-41bf-ad15-ab2651d3043c",
-      "ref": "100",
-      "nome": "Laço pontinhos dourados ( pérola )",
-      "slug": "laco-pontinhos-dourados-perola",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmx6b0ldt-b94f216d",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmx6b0ldt-b94f216d.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-02T15:51:37.614Z"
     },
     {
       "id": "produto-985cf4a4-c548-4724-8719-e2e22efa381e",
@@ -491,156 +191,6 @@
       "criadoEm": "2026-12-02T15:48:38.891Z"
     },
     {
-      "id": "produto-ebfd5fdc-c428-4499-a95b-e1a6a18cd00b",
-      "ref": "097",
-      "nome": "Laço 3 camadas coração (branco)",
-      "slug": "laco-3-camadas-coracao-branco",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmx6av450-eafa7a54",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmx6av450-eafa7a54.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-02T15:47:43.313Z"
-    },
-    {
-      "id": "produto-46aee605-80dd-4f4a-ba39-e65203e2781d",
-      "ref": "096",
-      "nome": "Laço dourado ",
-      "slug": "laco-dourado",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmx6au0jc-08fc46f9",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmx6au0jc-08fc46f9.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-02T15:46:53.648Z"
-    },
-    {
-      "id": "produto-150c045a-f672-4871-83e0-43f58bc129fd",
-      "ref": "095",
-      "nome": "Laço prata",
-      "slug": "laco-prata",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmx6atb1h-11c7719d",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmx6atb1h-11c7719d.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-12-02T15:45:55.248Z"
-    },
-    {
-      "id": "produto-29e564a9-3967-420e-9194-1356344933e9",
-      "ref": "094",
-      "nome": "Lacinhos dourados tirinha",
-      "slug": "lacinhos-dourados-tirinha",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmwxav5nj-8ad05f5b",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmwxav5nj-8ad05f5b.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-11-26T08:37:51.151Z"
-    },
-    {
-      "id": "produto-e2776073-b90a-44d2-b5c1-f1947345185e",
-      "ref": "093",
-      "nome": "Laço veludo (marfim)",
-      "slug": "laco-veludo-marfim",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmwxatzpj-8372e721",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmwxatzpj-8372e721.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-11-26T08:36:53.402Z"
-    },
-    {
-      "id": "produto-4bbfe0fc-4ee0-4952-95b5-9cd8f4c817e8",
-      "ref": "092",
-      "nome": "Laço veludo ( vermelho)",
-      "slug": "laco-veludo-vermelho",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmwxas5da-5b0ec902",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmwxas5da-5b0ec902.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-11-26T08:35:26.305Z"
-    },
-    {
       "id": "produto-703ef2da-5f13-4e15-bf36-751e2dfa0d10",
       "ref": "091",
       "nome": "Lacinhos dourados ( marfim)",
@@ -664,31 +214,6 @@
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-26T08:34:50.751Z"
-    },
-    {
-      "id": "produto-f232749c-3fed-4d8c-9ecf-684595ac7a91",
-      "ref": "090",
-      "nome": "Lacinhos dourados (branco)",
-      "slug": "lacinhos-dourados-branco",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmwxaqjck-850640f0",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmwxaqjck-850640f0.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-11-26T08:33:56.508Z"
     },
     {
       "id": "produto-c9a6e5ba-52dd-43cc-b912-43e0bf46bf03",
@@ -741,31 +266,6 @@
       "criadoEm": "2026-11-26T08:25:37.949Z"
     },
     {
-      "id": "produto-c63fccf7-fe8d-47b9-b5ce-098b6f369c1e",
-      "ref": "087",
-      "nome": "Laço pedrinhas ( vermelho )",
-      "slug": "laco-pedrinhas-vermelho",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmwxae0iq-0af7d608",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmwxae0iq-0af7d608.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-11-26T08:24:21.414Z"
-    },
-    {
       "id": "produto-21668f6f-8156-43bb-912f-6544cfcea08c",
       "ref": "086",
       "nome": "Lacinhos dourados com coração ",
@@ -789,31 +289,6 @@
       "esgotado": true,
       "somenteCampanha": false,
       "criadoEm": "2026-11-26T08:21:49.578Z"
-    },
-    {
-      "id": "produto-8b73203c-7488-4b42-b0a8-a61ad75b16c4",
-      "ref": "085",
-      "nome": "Laço veludo branco pontos dourados ",
-      "slug": "laco-veludo-branco-pontos-dourados",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmwxa8dyg-ae674ec2",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmwxa8dyg-ae674ec2.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-11-26T08:19:44.895Z"
     },
     {
       "id": "produto-8a4070e3-959a-4fd1-8f14-9fedd8e911c4",
@@ -941,31 +416,6 @@
       "criadoEm": "2026-11-26T08:05:04.341Z"
     },
     {
-      "id": "produto-92b38501-a571-45fa-8996-19c080c70502",
-      "ref": "079",
-      "nome": "Laço pedrinhas (branco)",
-      "slug": "laco-pedrinhas",
-      "descricao": "",
-      "preco": 5,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmwx9ol96-74bcf71b",
-          "w": 3024,
-          "h": 4032,
-          "ext": "jpg",
-          "original": "fmwx9ol96-74bcf71b.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-11-26T02:52:12.768Z"
-    },
-    {
       "id": "produto-594690a1-4f1e-4521-bc08-5d80aa79d84b",
       "ref": "078",
       "nome": "Tiara pérola 4",
@@ -1064,31 +514,6 @@
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-19T07:39:32.649Z"
-    },
-    {
-      "id": "produto-3121f8c3-fd45-4d43-ad16-4ed18e2bf16e",
-      "ref": "074",
-      "nome": "Laço tirinha branco",
-      "slug": "laco-tirinha-branco",
-      "descricao": "",
-      "preco": 4,
-      "unidade": "unidade",
-      "categoria": "lacos",
-      "fotos": [
-        {
-          "id": "fmwma2le6-7c217ade",
-          "w": 1792,
-          "h": 2400,
-          "ext": "jpg",
-          "original": "fmwma2le6-7c217ade.jpg"
-        }
-      ],
-      "visivel": true,
-      "destaque": false,
-      "novidade": false,
-      "esgotado": false,
-      "somenteCampanha": false,
-      "criadoEm": "2026-11-18T15:29:55.170Z"
     },
     {
       "id": "produto-01d875e4-0aa8-4e79-8a9c-0fcbf0405b3d",
@@ -3112,7 +2537,788 @@
       "criadoEm": "2026-11-17T00:00:00.000Z"
     }
   ],
-  "lixeira": [],
+  "lixeira": [
+    {
+      "id": "produto-f232749c-3fed-4d8c-9ecf-684595ac7a91",
+      "ref": "090",
+      "nome": "Lacinhos dourados (branco)",
+      "slug": "lacinhos-dourados-branco",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmwxaqjck-850640f0",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmwxaqjck-850640f0.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-11-26T08:33:56.508Z",
+      "excluidoEm": "2026-12-16T19:22:23.434Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 7
+      }
+    },
+    {
+      "id": "produto-66261ab6-1090-458e-a5a7-5d70ae6a346c",
+      "ref": "113",
+      "nome": "Laço encanto",
+      "slug": "laco-encanto-2",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxg6u6yt-122e858b",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxg6u6yt-122e858b.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": true,
+      "novidade": true,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-09T13:52:45.292Z",
+      "excluidoEm": "2026-12-16T19:22:18.410Z",
+      "_lembrar": {
+        "novidades": true,
+        "destaques": true,
+        "campanhas": [],
+        "posicao": 2
+      }
+    },
+    {
+      "id": "produto-48eca76a-d9a1-490a-a7f4-8a6ea3db6f1b",
+      "ref": "110",
+      "nome": "Laço tirinha coração ",
+      "slug": "laco-tirinha-coracao-2",
+      "descricao": "",
+      "preco": 4,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxf1xdk3-5111e3da",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxf1xdk3-5111e3da.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": true,
+      "novidade": true,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-08T18:38:24.196Z",
+      "excluidoEm": "2026-12-16T19:22:11.079Z",
+      "_lembrar": {
+        "novidades": true,
+        "destaques": true,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 4
+      }
+    },
+    {
+      "id": "produto-07a3fd75-6c19-4bba-83a1-81e2a2899a0e",
+      "ref": "109",
+      "nome": "Laço tirinha coração ",
+      "slug": "laco-tirinha-coracao",
+      "descricao": "",
+      "preco": 4,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxf1xn1s-570534bd",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxf1xn1s-570534bd.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": true,
+      "novidade": true,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-08T18:37:18.456Z",
+      "excluidoEm": "2026-12-16T19:22:05.249Z",
+      "_lembrar": {
+        "novidades": true,
+        "destaques": true,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 5
+      }
+    },
+    {
+      "id": "produto-334da34e-e6cb-4f09-b97c-698bc0770d33",
+      "ref": "108",
+      "nome": "Lacinhos dourados ( branco e marfim)",
+      "slug": "lacinhos-dourados-branco-e-marfim",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxezqzk5-48138f13",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxezqzk5-48138f13.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-08T17:43:47.642Z",
+      "excluidoEm": "2026-12-16T19:21:58.351Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 6
+      }
+    },
+    {
+      "id": "produto-1d19af75-8120-4ed8-abc5-f87230e76896",
+      "ref": "107",
+      "nome": "Laço colmeia ",
+      "slug": "laco-colmeia",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxezj2d7-33f31bf3",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxezj2d7-33f31bf3.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-08T17:39:50.607Z",
+      "excluidoEm": "2026-12-16T19:21:52.119Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 7
+      }
+    },
+    {
+      "id": "produto-6f3cad8c-2203-4111-9b3a-d3f6c34e1224",
+      "ref": "106",
+      "nome": "Lacinhos dourados com coração ",
+      "slug": "lacinhos-dourados-com-coracao",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6s8k61-7491e82a",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6s8k61-7491e82a.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T23:53:47.824Z",
+      "excluidoEm": "2026-12-16T19:21:46.659Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 8
+      }
+    },
+    {
+      "id": "produto-c2fdb959-6ad1-4082-97f1-7100289f3805",
+      "ref": "105",
+      "nome": "Lacinhos dourados ",
+      "slug": "lacinhos-dourados-2",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6s662v-7b6955f6",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6s662v-7b6955f6.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T23:51:28.929Z",
+      "excluidoEm": "2026-12-16T19:21:41.654Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 9
+      }
+    },
+    {
+      "id": "produto-ebfd5fdc-c428-4499-a95b-e1a6a18cd00b",
+      "ref": "097",
+      "nome": "Laço 3 camadas coração (branco)",
+      "slug": "laco-3-camadas-coracao-branco",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6av450-eafa7a54",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6av450-eafa7a54.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:47:43.313Z",
+      "excluidoEm": "2026-12-16T19:21:33.985Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 13
+      }
+    },
+    {
+      "id": "produto-46aee605-80dd-4f4a-ba39-e65203e2781d",
+      "ref": "096",
+      "nome": "Laço dourado ",
+      "slug": "laco-dourado",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6au0jc-08fc46f9",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6au0jc-08fc46f9.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:46:53.648Z",
+      "excluidoEm": "2026-12-16T19:21:27.665Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 14
+      }
+    },
+    {
+      "id": "produto-150c045a-f672-4871-83e0-43f58bc129fd",
+      "ref": "095",
+      "nome": "Laço prata",
+      "slug": "laco-prata",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6atb1h-11c7719d",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6atb1h-11c7719d.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:45:55.248Z",
+      "excluidoEm": "2026-12-16T19:21:23.305Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 15
+      }
+    },
+    {
+      "id": "produto-e2776073-b90a-44d2-b5c1-f1947345185e",
+      "ref": "093",
+      "nome": "Laço veludo (marfim)",
+      "slug": "laco-veludo-marfim",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmwxatzpj-8372e721",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmwxatzpj-8372e721.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-11-26T08:36:53.402Z",
+      "excluidoEm": "2026-12-16T19:21:16.201Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 16
+      }
+    },
+    {
+      "id": "produto-29e564a9-3967-420e-9194-1356344933e9",
+      "ref": "094",
+      "nome": "Lacinhos dourados tirinha",
+      "slug": "lacinhos-dourados-tirinha",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmwxav5nj-8ad05f5b",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmwxav5nj-8ad05f5b.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-11-26T08:37:51.151Z",
+      "excluidoEm": "2026-12-16T19:21:11.043Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 16
+      }
+    },
+    {
+      "id": "produto-8b73203c-7488-4b42-b0a8-a61ad75b16c4",
+      "ref": "085",
+      "nome": "Laço veludo branco pontos dourados ",
+      "slug": "laco-veludo-branco-pontos-dourados",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmwxa8dyg-ae674ec2",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmwxa8dyg-ae674ec2.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-11-26T08:19:44.895Z",
+      "excluidoEm": "2026-12-16T19:21:05.365Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 23
+      }
+    },
+    {
+      "id": "produto-92b38501-a571-45fa-8996-19c080c70502",
+      "ref": "079",
+      "nome": "Laço pedrinhas (branco)",
+      "slug": "laco-pedrinhas",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmwx9ol96-74bcf71b",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmwx9ol96-74bcf71b.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-11-26T02:52:12.768Z",
+      "excluidoEm": "2026-12-16T19:20:57.284Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 29
+      }
+    },
+    {
+      "id": "produto-3121f8c3-fd45-4d43-ad16-4ed18e2bf16e",
+      "ref": "074",
+      "nome": "Laço tirinha branco",
+      "slug": "laco-tirinha-branco",
+      "descricao": "",
+      "preco": 4,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmwma2le6-7c217ade",
+          "w": 1792,
+          "h": 2400,
+          "ext": "jpg",
+          "original": "fmwma2le6-7c217ade.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-11-18T15:29:55.170Z",
+      "excluidoEm": "2026-12-16T19:20:51.008Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "reveillon"
+        ],
+        "posicao": 34
+      }
+    },
+    {
+      "id": "produto-25342946-70df-45f7-845d-ed25ef79c715",
+      "ref": "111",
+      "nome": "Laço tirinha",
+      "slug": "laco-tirinha",
+      "descricao": "",
+      "preco": 4,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxf1z0wy-77442607",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxf1z0wy-77442607.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": true,
+      "novidade": true,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-08T18:48:41.493Z",
+      "excluidoEm": "2026-12-16T19:20:44.794Z",
+      "_lembrar": {
+        "novidades": true,
+        "destaques": true,
+        "campanhas": [
+          "natal"
+        ],
+        "posicao": 4
+      }
+    },
+    {
+      "id": "produto-537ec8e1-82a4-4172-af54-6238c1f1db03",
+      "ref": "103",
+      "nome": "Laço único ( pérola )",
+      "slug": "laco-unico-perola",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6bahzh-c2ed0d30",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6bahzh-c2ed0d30.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:59:40.269Z",
+      "excluidoEm": "2026-12-16T19:20:36.999Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "natal"
+        ],
+        "posicao": 12
+      }
+    },
+    {
+      "id": "produto-f1ed1393-7fde-40cd-a24f-fe5262ae19d1",
+      "ref": "102",
+      "nome": "Laço único ( meia cana)",
+      "slug": "laco-unico-meia-cana",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6b9mhy-7da0563f",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6b9mhy-7da0563f.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:53:02.947Z",
+      "excluidoEm": "2026-12-16T19:20:31.347Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "natal"
+        ],
+        "posicao": 13
+      }
+    },
+    {
+      "id": "produto-78d0f689-3bf4-4e93-aebc-0de8b6835f09",
+      "ref": "101",
+      "nome": "Laço 3 camadas coração (vermelho)",
+      "slug": "laco-3-camadas-coracao-vermelho",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6b16g6-400511d2",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6b16g6-400511d2.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:52:20.135Z",
+      "excluidoEm": "2026-12-16T19:20:24.747Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": true,
+        "campanhas": [
+          "natal"
+        ],
+        "posicao": 14
+      }
+    },
+    {
+      "id": "produto-2d61dc42-a152-41bf-ad15-ab2651d3043c",
+      "ref": "100",
+      "nome": "Laço pontinhos dourados ( pérola )",
+      "slug": "laco-pontinhos-dourados-perola",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmx6b0ldt-b94f216d",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmx6b0ldt-b94f216d.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-02T15:51:37.614Z",
+      "excluidoEm": "2026-12-16T19:20:11.927Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "natal"
+        ],
+        "posicao": 15
+      }
+    },
+    {
+      "id": "produto-4bbfe0fc-4ee0-4952-95b5-9cd8f4c817e8",
+      "ref": "092",
+      "nome": "Laço veludo ( vermelho)",
+      "slug": "laco-veludo-vermelho",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmwxas5da-5b0ec902",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmwxas5da-5b0ec902.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-11-26T08:35:26.305Z",
+      "excluidoEm": "2026-12-16T19:20:03.489Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "natal"
+        ],
+        "posicao": 22
+      }
+    },
+    {
+      "id": "produto-c63fccf7-fe8d-47b9-b5ce-098b6f369c1e",
+      "ref": "087",
+      "nome": "Laço pedrinhas ( vermelho )",
+      "slug": "laco-pedrinhas-vermelho",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmwxae0iq-0af7d608",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmwxae0iq-0af7d608.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-11-26T08:24:21.414Z",
+      "excluidoEm": "2026-12-16T19:19:56.400Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [
+          "natal"
+        ],
+        "posicao": 27
+      }
+    }
+  ],
   "inicio": {
     "hero": {
       "ativo": true,
@@ -3172,10 +3378,6 @@
           "produto-d349923d-ffe1-4fe6-a929-126c9bff8643",
           "produto-8a4070e3-959a-4fd1-8f14-9fedd8e911c4",
           "produto-1ae10014-6489-44fb-ac16-5ebf67a4253f",
-          "produto-66261ab6-1090-458e-a5a7-5d70ae6a346c",
-          "produto-25342946-70df-45f7-845d-ed25ef79c715",
-          "produto-48eca76a-d9a1-490a-a7f4-8a6ea3db6f1b",
-          "produto-07a3fd75-6c19-4bba-83a1-81e2a2899a0e",
           "produto-21e41586-4990-45cd-b6ef-422e653991c5"
         ]
       },
@@ -3191,11 +3393,7 @@
           "produto-eab79033-2787-47ff-ad33-373d6fffc565",
           "produto-28",
           "produto-30",
-          "produto-66261ab6-1090-458e-a5a7-5d70ae6a346c",
           "produto-1ae10014-6489-44fb-ac16-5ebf67a4253f",
-          "produto-25342946-70df-45f7-845d-ed25ef79c715",
-          "produto-48eca76a-d9a1-490a-a7f4-8a6ea3db6f1b",
-          "produto-07a3fd75-6c19-4bba-83a1-81e2a2899a0e",
           "produto-21e41586-4990-45cd-b6ef-422e653991c5"
         ]
       },
@@ -3247,17 +3445,10 @@
         "produto-2b33c6a8-9d50-4854-aae8-9f4611bdee76",
         "produto-6f60c305-1aee-4d23-9bb6-1ff8dd651215",
         "produto-c7e692c6-6d49-44e9-95aa-5cd1e53c502e",
-        "produto-c63fccf7-fe8d-47b9-b5ce-098b6f369c1e",
         "produto-dadb5909-7d40-465e-bf6f-beb1e13c2b47",
         "produto-c9a6e5ba-52dd-43cc-b912-43e0bf46bf03",
-        "produto-4bbfe0fc-4ee0-4952-95b5-9cd8f4c817e8",
         "produto-e662bd0c-93b7-4a3c-9f55-c053b2ba1457",
-        "produto-985cf4a4-c548-4724-8719-e2e22efa381e",
-        "produto-2d61dc42-a152-41bf-ad15-ab2651d3043c",
-        "produto-78d0f689-3bf4-4e93-aebc-0de8b6835f09",
-        "produto-f1ed1393-7fde-40cd-a24f-fe5262ae19d1",
-        "produto-537ec8e1-82a4-4172-af54-6238c1f1db03",
-        "produto-25342946-70df-45f7-845d-ed25ef79c715"
+        "produto-985cf4a4-c548-4724-8719-e2e22efa381e"
       ],
       "musica": {
         "ativa": true,
@@ -3291,32 +3482,17 @@
         "produto-18dd34f3-3a5c-4e07-b3b2-8e62be3a3c11",
         "produto-df14cf33-8da9-4862-b6e7-91fa23d362d4",
         "produto-01d875e4-0aa8-4e79-8a9c-0fcbf0405b3d",
-        "produto-3121f8c3-fd45-4d43-ad16-4ed18e2bf16e",
         "produto-594690a1-4f1e-4521-bc08-5d80aa79d84b",
         "produto-ddd840c7-44ce-4fde-918e-47dc65d151e5",
         "produto-27fecfb2-00eb-4d08-a572-d6cd3d264076",
         "produto-d77c720a-115f-4017-aeb2-ea217bdd0cad",
-        "produto-92b38501-a571-45fa-8996-19c080c70502",
         "produto-86ca5c85-f7fd-4b3f-b573-23ca20a919a9",
         "produto-db3b0e88-9a1a-4974-81fd-93ea949df541",
         "produto-c55c5f4d-46a0-46b6-b748-3269e0275421",
         "produto-70cd6283-83c9-4a92-83a4-3cc410e577ce",
-        "produto-8b73203c-7488-4b42-b0a8-a61ad75b16c4",
         "produto-21668f6f-8156-43bb-912f-6544cfcea08c",
-        "produto-f232749c-3fed-4d8c-9ecf-684595ac7a91",
         "produto-703ef2da-5f13-4e15-bf36-751e2dfa0d10",
-        "produto-e2776073-b90a-44d2-b5c1-f1947345185e",
-        "produto-29e564a9-3967-420e-9194-1356344933e9",
-        "produto-150c045a-f672-4871-83e0-43f58bc129fd",
-        "produto-46aee605-80dd-4f4a-ba39-e65203e2781d",
-        "produto-ebfd5fdc-c428-4499-a95b-e1a6a18cd00b",
-        "produto-43ca1081-93f8-4848-8941-fdc28231a420",
-        "produto-c2fdb959-6ad1-4082-97f1-7100289f3805",
-        "produto-6f3cad8c-2203-4111-9b3a-d3f6c34e1224",
-        "produto-1d19af75-8120-4ed8-abc5-f87230e76896",
-        "produto-334da34e-e6cb-4f09-b97c-698bc0770d33",
-        "produto-07a3fd75-6c19-4bba-83a1-81e2a2899a0e",
-        "produto-48eca76a-d9a1-490a-a7f4-8a6ea3db6f1b"
+        "produto-43ca1081-93f8-4848-8941-fdc28231a420"
       ],
       "musica": {
         "ativa": true,
