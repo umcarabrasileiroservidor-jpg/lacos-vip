@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-16T20:01:42.496Z",
+  "atualizadoEm": "2026-12-16T23:15:37.414Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -296,7 +296,7 @@
       "nome": "Laço ",
       "slug": "laco-8",
       "descricao": "",
-      "preco": 5,
+      "preco": 4,
       "unidade": "unidade",
       "categoria": "lacos",
       "fotos": [
