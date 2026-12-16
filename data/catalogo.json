@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-16T19:37:57.142Z",
+  "atualizadoEm": "2026-12-16T19:44:24.491Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -66,22 +66,354 @@
   ],
   "produtos": [
     {
-      "id": "produto-f5be9ca2-bd91-4334-a84b-b0e8a4c8e443",
-      "ref": "118",
-      "nome": "",
-      "slug": "",
+      "id": "produto-93b142f2-ba8f-4e4d-8e9b-febb215cc696",
+      "ref": "131",
+      "nome": "Laço ",
+      "slug": "laco-17",
       "descricao": "",
-      "preco": 0,
+      "preco": 5,
       "unidade": "unidade",
       "categoria": "lacos",
-      "fotos": [],
+      "fotos": [
+        {
+          "id": "fmxqjgc1v-cc89e8b2",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjgc1v-cc89e8b2.jpg"
+        }
+      ],
       "visivel": true,
       "destaque": false,
       "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
-      "criadoEm": "2026-12-16T19:38:01.566Z",
-      "_novo": true
+      "criadoEm": "2026-12-16T19:43:35.541Z"
+    },
+    {
+      "id": "produto-c108e4e7-1928-4967-8696-7a71fa04c15c",
+      "ref": "130",
+      "nome": "Laço ",
+      "slug": "laco-16",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjfweq-af1810f6",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjfweq-af1810f6.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:43:16.038Z"
+    },
+    {
+      "id": "produto-a065be75-8151-4a29-9f26-84bee92befa5",
+      "ref": "129",
+      "nome": "Laço ",
+      "slug": "laco-15",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjfho5-48c2007e",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjfho5-48c2007e.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:42:54.485Z"
+    },
+    {
+      "id": "produto-fe70a77c-07b2-465f-9a84-b72e6754fd67",
+      "ref": "128",
+      "nome": "Laço ",
+      "slug": "laco-14",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjez2v-4ae13513",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjez2v-4ae13513.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:42:22.394Z"
+    },
+    {
+      "id": "produto-43d64f10-16f7-4d05-964a-f7a363225028",
+      "ref": "127",
+      "nome": "Laço ",
+      "slug": "laco-13",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjee4x-1b6a4625",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjee4x-1b6a4625.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:42:04.159Z"
+    },
+    {
+      "id": "produto-07503576-3c2e-4016-8a9f-5fcc2f63443c",
+      "ref": "126",
+      "nome": "Laço ",
+      "slug": "laco-12",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjduko-668063d3",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjduko-668063d3.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:41:36.033Z"
+    },
+    {
+      "id": "produto-ef990698-eff4-4809-9daa-0554cd6732c6",
+      "ref": "125",
+      "nome": "Laço ",
+      "slug": "laco-11",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjdatq-0d40e997",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjdatq-0d40e997.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:41:13.175Z"
+    },
+    {
+      "id": "produto-da2e6c7d-1c88-4e7c-81b0-685da3a9ae49",
+      "ref": "124",
+      "nome": "Laço",
+      "slug": "laco-10",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjcr4a-70b30d4f",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjcr4a-70b30d4f.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:40:46.348Z"
+    },
+    {
+      "id": "produto-63bcd085-277b-4dbf-9adb-f134915685d7",
+      "ref": "123",
+      "nome": "Laço ",
+      "slug": "laco-9",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjcald-7f34459d",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjcald-7f34459d.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:40:27.886Z"
+    },
+    {
+      "id": "produto-20a7f3a5-725d-4884-96fb-b4d600af5453",
+      "ref": "122",
+      "nome": "Laço ",
+      "slug": "laco-8",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjbs75-d7c5f0e3",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjbs75-d7c5f0e3.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:40:03.723Z"
+    },
+    {
+      "id": "produto-5f0527a8-b0f9-48f7-a56b-b1fb9dd2cc7c",
+      "ref": "121",
+      "nome": "Laço ",
+      "slug": "laco-7",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjb6ut-6c97d2fc",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjb6ut-6c97d2fc.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:39:21.534Z"
+    },
+    {
+      "id": "produto-27c28304-961c-42fb-933a-5c974932c776",
+      "ref": "120",
+      "nome": "Laço ",
+      "slug": "laco-6",
+      "descricao": "",
+      "preco": 4,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqjakos-64111703",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqjakos-64111703.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:39:03.344Z"
+    },
+    {
+      "id": "produto-49720230-1755-406e-8b5d-8e4738c650fb",
+      "ref": "119",
+      "nome": "Laço ",
+      "slug": "laco-5",
+      "descricao": "",
+      "preco": 4,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqja2hb-1c119b7c",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqja2hb-1c119b7c.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:38:27.048Z"
+    },
+    {
+      "id": "produto-f5be9ca2-bd91-4334-a84b-b0e8a4c8e443",
+      "ref": "118",
+      "nome": "Laço ",
+      "slug": "laco-4",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqj998e-3590f95e",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqj998e-3590f95e.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:38:01.566Z"
     },
     {
       "id": "produto-755e15b3-34b0-4929-8f7b-6d44d1c4259d",
@@ -3571,7 +3903,12 @@
         "produto-c9a6e5ba-52dd-43cc-b912-43e0bf46bf03",
         "produto-e662bd0c-93b7-4a3c-9f55-c053b2ba1457",
         "produto-985cf4a4-c548-4724-8719-e2e22efa381e",
-        "produto-b74fddb6-a57c-4e52-8e07-bc183444b561"
+        "produto-b74fddb6-a57c-4e52-8e07-bc183444b561",
+        "produto-49720230-1755-406e-8b5d-8e4738c650fb",
+        "produto-5f0527a8-b0f9-48f7-a56b-b1fb9dd2cc7c",
+        "produto-20a7f3a5-725d-4884-96fb-b4d600af5453",
+        "produto-ef990698-eff4-4809-9daa-0554cd6732c6",
+        "produto-a065be75-8151-4a29-9f26-84bee92befa5"
       ],
       "musica": {
         "ativa": true,
@@ -3615,7 +3952,14 @@
         "produto-70cd6283-83c9-4a92-83a4-3cc410e577ce",
         "produto-21668f6f-8156-43bb-912f-6544cfcea08c",
         "produto-703ef2da-5f13-4e15-bf36-751e2dfa0d10",
-        "produto-43ca1081-93f8-4848-8941-fdc28231a420"
+        "produto-43ca1081-93f8-4848-8941-fdc28231a420",
+        "produto-63bcd085-277b-4dbf-9adb-f134915685d7",
+        "produto-da2e6c7d-1c88-4e7c-81b0-685da3a9ae49",
+        "produto-07503576-3c2e-4016-8a9f-5fcc2f63443c",
+        "produto-43d64f10-16f7-4d05-964a-f7a363225028",
+        "produto-fe70a77c-07b2-465f-9a84-b72e6754fd67",
+        "produto-c108e4e7-1928-4967-8696-7a71fa04c15c",
+        "produto-93b142f2-ba8f-4e4d-8e9b-febb215cc696"
       ],
       "musica": {
         "ativa": true,
