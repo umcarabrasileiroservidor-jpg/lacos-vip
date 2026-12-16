@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-16T19:54:20.130Z",
+  "atualizadoEm": "2026-12-16T20:01:42.496Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -519,7 +519,45 @@
       "novidade": true,
       "esgotado": false,
       "somenteCampanha": false,
-      "criadoEm": "2026-12-10T00:28:38.601Z"
+      "criadoEm": "2026-12-10T00:28:38.601Z",
+      "temCores": true,
+      "cores": [
+        {
+          "id": "c1",
+          "nome": "Branco",
+          "foto": null
+        },
+        {
+          "id": "c2",
+          "nome": "Lilás",
+          "foto": null
+        },
+        {
+          "id": "c3",
+          "nome": "Marfim",
+          "foto": null
+        },
+        {
+          "id": "c4",
+          "nome": "Rosa bebe",
+          "foto": null
+        },
+        {
+          "id": "c5",
+          "nome": "Preto",
+          "foto": null
+        },
+        {
+          "id": "c6",
+          "nome": "Azul bebe",
+          "foto": null
+        },
+        {
+          "id": "c7",
+          "nome": "Vermelho",
+          "foto": null
+        }
+      ]
     },
     {
       "id": "produto-1ae10014-6489-44fb-ac16-5ebf67a4253f",
@@ -544,7 +582,40 @@
       "novidade": true,
       "esgotado": false,
       "somenteCampanha": false,
-      "criadoEm": "2026-12-09T13:42:43.196Z"
+      "criadoEm": "2026-12-09T13:42:43.196Z",
+      "temCores": true,
+      "cores": [
+        {
+          "id": "c1",
+          "nome": "Rosa bebe",
+          "foto": null
+        },
+        {
+          "id": "c2",
+          "nome": "Amarelo",
+          "foto": null
+        },
+        {
+          "id": "c3",
+          "nome": "Rose",
+          "foto": null
+        },
+        {
+          "id": "c4",
+          "nome": "Azul bebe",
+          "foto": null
+        },
+        {
+          "id": "c5",
+          "nome": "Preto",
+          "foto": null
+        },
+        {
+          "id": "c6",
+          "nome": "Verde",
+          "foto": null
+        }
+      ]
     },
     {
       "id": "produto-985cf4a4-c548-4724-8719-e2e22efa381e",
@@ -716,7 +787,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T04:04:43.392Z"
@@ -741,7 +812,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T04:04:20.048Z"
@@ -766,7 +837,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T04:04:07.680Z"
@@ -791,7 +862,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:59:09.896Z"
@@ -923,7 +994,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:40:09.404Z"
@@ -948,7 +1019,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:39:37.883Z"
@@ -973,7 +1044,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:38:57.588Z"
@@ -998,7 +1069,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:38:30.760Z"
@@ -1023,7 +1094,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:37:43.489Z"
@@ -1123,7 +1194,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:27:57.735Z"
@@ -1273,7 +1344,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:16:05.003Z"
@@ -1298,7 +1369,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:14:43.141Z"
@@ -1323,7 +1394,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:13:57.537Z"
@@ -1348,7 +1419,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:13:32.148Z"
@@ -1398,7 +1469,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:12:00.642Z"
@@ -1423,7 +1494,7 @@
       ],
       "visivel": true,
       "destaque": false,
-      "novidade": true,
+      "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
       "criadoEm": "2026-11-18T03:08:52.110Z"
@@ -1603,7 +1674,7 @@
         }
       ],
       "visivel": true,
-      "destaque": false,
+      "destaque": true,
       "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
@@ -1628,7 +1699,7 @@
         }
       ],
       "visivel": true,
-      "destaque": false,
+      "destaque": true,
       "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
@@ -1749,7 +1820,7 @@
         }
       ],
       "visivel": true,
-      "destaque": false,
+      "destaque": true,
       "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
@@ -1774,7 +1845,7 @@
         }
       ],
       "visivel": true,
-      "destaque": false,
+      "destaque": true,
       "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
@@ -1820,7 +1891,7 @@
         }
       ],
       "visivel": true,
-      "destaque": false,
+      "destaque": true,
       "novidade": false,
       "esgotado": false,
       "somenteCampanha": false,
@@ -4094,32 +4165,16 @@
         "subtitulo": "Acabou de chegar",
         "limite": 0,
         "produtos": [
-          "produto-3e759968-3f17-4028-8168-7d71e9dd363e",
-          "produto-e9143076-39cc-422d-82e5-14e540f52c36",
           "produto-361ca528-9b06-4429-8c32-0bbdfaa6a751",
-          "produto-67fe5b83-c35d-4c6d-9fc2-5ecbdac40953",
-          "produto-6b4128c6-36ad-433c-81c4-c36b66725a61",
-          "produto-e9d33267-a9e8-4ad4-b202-d0cbee58a4a0",
-          "produto-6cbb4e32-6061-453a-aa98-8d9fb008c211",
           "produto-fc5e2676-2d69-4dec-bd33-4c8e913c263d",
           "produto-8443e802-3ac0-47d6-8b10-8c5dbfb83b9f",
           "produto-dca72f9f-6f87-4455-bda3-809ca09e0289",
           "produto-b10c4703-1655-4af3-b1a5-a3dcbeb4bf10",
           "produto-8d7f51d1-5380-4406-9aa6-a54e69b65783",
-          "produto-8ca63546-1215-4f4a-b30c-7310b1c35979",
           "produto-27fecfb2-00eb-4d08-a572-d6cd3d264076",
           "produto-d77c720a-115f-4017-aeb2-ea217bdd0cad",
-          "produto-71e29e63-dbe5-4b6b-a713-f952683e7fce",
-          "produto-cc9eaae7-d1c3-4d83-8462-8ed787073d05",
-          "produto-edbc0eb6-d394-47cd-84dd-0b47c2acc51c",
-          "produto-7a2ebeb5-7b4f-47bc-b706-ab2288d59f31",
-          "produto-39d0b923-8931-451f-bc62-bf04f6e7aeb1",
           "produto-c4b5d96f-0018-43ea-9724-686ed34ce966",
           "produto-37f89007-6549-4a68-9958-a7d318ab65e0",
-          "produto-1867b718-cda4-4788-a724-c64707f5deb9",
-          "produto-7c21e3e5-8bd8-4cda-baab-54f1c702cb69",
-          "produto-19de95ff-a305-49ee-b380-b8fc23c9a7df",
-          "produto-3c6e4dd2-301b-4dca-9b2b-d4e65023af08",
           "produto-1ae10014-6489-44fb-ac16-5ebf67a4253f",
           "produto-21e41586-4990-45cd-b6ef-422e653991c5",
           "produto-49720230-1755-406e-8b5d-8e4738c650fb",
@@ -4143,7 +4198,12 @@
           "produto-21e41586-4990-45cd-b6ef-422e653991c5",
           "produto-49720230-1755-406e-8b5d-8e4738c650fb",
           "produto-27c28304-961c-42fb-933a-5c974932c776",
-          "produto-f5be9ca2-bd91-4334-a84b-b0e8a4c8e443"
+          "produto-f5be9ca2-bd91-4334-a84b-b0e8a4c8e443",
+          "produto-kit-oculos-lacinho-colar",
+          "produto-1789521411041",
+          "produto-13",
+          "produto-8",
+          "produto-7"
         ]
       },
       {
