@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizadoEm": "2026-12-16T19:22:49.275Z",
+  "atualizadoEm": "2026-12-16T19:30:08.032Z",
   "loja": {
     "nome": "Laços VIP",
     "slogan": "Pequenos detalhes. Grandes encantos.",
@@ -65,6 +65,31 @@
     }
   ],
   "produtos": [
+    {
+      "id": "produto-b74fddb6-a57c-4e52-8e07-bc183444b561",
+      "ref": "115",
+      "nome": "Laço ",
+      "slug": "laco",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqixo9q-345531c7",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqixo9q-345531c7.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:28:53.282Z"
+    },
     {
       "id": "produto-21e41586-4990-45cd-b6ef-422e653991c5",
       "ref": "114",
@@ -2539,6 +2564,60 @@
   ],
   "lixeira": [
     {
+      "id": "produto-e8644356-bb3e-4570-b436-9f9a0bdf0f6d",
+      "ref": "116",
+      "nome": "Laço ",
+      "slug": "laco-2",
+      "descricao": "",
+      "preco": 5,
+      "unidade": "unidade",
+      "categoria": "lacos",
+      "fotos": [
+        {
+          "id": "fmxqiyff6-fbdd60a2",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqiyff6-fbdd60a2.jpg"
+        },
+        {
+          "id": "fmxqiyfmm-7673379e",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqiyfmm-7673379e.jpg"
+        },
+        {
+          "id": "fmxqiyfta-d99ed774",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqiyfta-d99ed774.jpg"
+        },
+        {
+          "id": "fmxqiyg07-37561b8f",
+          "w": 3024,
+          "h": 4032,
+          "ext": "jpg",
+          "original": "fmxqiyg07-37561b8f.jpg"
+        }
+      ],
+      "visivel": true,
+      "destaque": false,
+      "novidade": false,
+      "esgotado": false,
+      "somenteCampanha": false,
+      "criadoEm": "2026-12-16T19:29:25.594Z",
+      "_novo": true,
+      "excluidoEm": "2026-12-16T19:30:06.334Z",
+      "_lembrar": {
+        "novidades": false,
+        "destaques": false,
+        "campanhas": [],
+        "posicao": 0
+      }
+    },
+    {
       "id": "produto-f232749c-3fed-4d8c-9ecf-684595ac7a91",
       "ref": "090",
       "nome": "Lacinhos dourados (branco)",
@@ -3448,7 +3527,8 @@
         "produto-dadb5909-7d40-465e-bf6f-beb1e13c2b47",
         "produto-c9a6e5ba-52dd-43cc-b912-43e0bf46bf03",
         "produto-e662bd0c-93b7-4a3c-9f55-c053b2ba1457",
-        "produto-985cf4a4-c548-4724-8719-e2e22efa381e"
+        "produto-985cf4a4-c548-4724-8719-e2e22efa381e",
+        "produto-b74fddb6-a57c-4e52-8e07-bc183444b561"
       ],
       "musica": {
         "ativa": true,
