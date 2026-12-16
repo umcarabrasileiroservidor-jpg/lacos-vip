@@ -2,6 +2,7 @@
 import {
   esc, dinheiro, semAcento, cartaoProduto, campanhasAtivas, produtoVisivel, ordenarDisponiveis,
   urlFoto, urlProduto, precoUnidade, mensagemPedido, linkWhats, icone, codificarItensPedido,
+  coresDoProduto, chaveItem, lerChaveItem, botaoEscolherCores,
 } from './nucleo.js';
 import { renderFaixa, renderHero, renderSecoes } from './paginas.js';
 
@@ -23,9 +24,13 @@ let carrinho = ler('lvip-pedido', {});
 let favoritos = ler('lvip-favoritos', []);
 let cliente = ler('lvip-cliente', { nome: '', cidade: '' });
 // remove do pedido o que não existe mais ou esgotou
-for (const id of Object.keys(carrinho)) {
+// (itens com cor: a cor precisa continuar existindo; produto que passou a ter cores perde o item sem cor)
+for (const chave of Object.keys(carrinho)) {
+  const { id, cor } = lerChaveItem(chave);
   const p = PRODUTOS.get(id);
-  if (!p || p.esgotado || !produtoVisivel(p, ativas) || !Number.isInteger(carrinho[id]) || carrinho[id] < 1) delete carrinho[id];
+  const cores = p ? coresDoProduto(p) : [];
+  const corOk = cor ? cores.some((c) => c.id === cor) : !cores.length;
+  if (!p || !corOk || p.esgotado || !produtoVisivel(p, ativas) || !Number.isInteger(carrinho[chave]) || carrinho[chave] < 1) delete carrinho[chave];
 }
 favoritos = favoritos.filter((id) => PRODUTOS.has(id));
 
@@ -81,27 +86,37 @@ function contagem() {
 
 // ---------- pedido ----------
 function qtdTotal() { return Object.values(carrinho).reduce((a, b) => a + b, 0); }
-function itensPedido() { return Object.entries(carrinho).map(([id, q]) => ({ p: PRODUTOS.get(id), q })).filter((x) => x.p); }
+function itensPedido() {
+  return Object.entries(carrinho).map(([chave, q]) => {
+    const { id, cor } = lerChaveItem(chave);
+    const p = PRODUTOS.get(id);
+    return { chave, p, q, cor: p && cor ? coresDoProduto(p).find((c) => c.id === cor) || null : null };
+  }).filter((x) => x.p);
+}
+/** Quantas peças de um produto já estão no pedido (somando todas as cores). */
+function qtdDoProduto(id) { return itensPedido().filter((x) => x.p.id === id).reduce((s, x) => s + x.q, 0); }
 function valorTotal() { return itensPedido().reduce((s, { p, q }) => s + p.preco * q, 0); }
 
-function definirQtd(id, q, origem) {
-  const p = PRODUTOS.get(id);
+function definirQtd(chave, q, origem) {
+  const p = PRODUTOS.get(lerChaveItem(chave).id);
   if (!p || p.esgotado) return;
-  const antes = carrinho[id] || 0;
+  const antes = carrinho[chave] || 0;
   q = Math.max(0, Math.min(999, Math.round(q)));
-  if (q === 0) delete carrinho[id]; else carrinho[id] = q;
+  if (q === 0) delete carrinho[chave]; else carrinho[chave] = q;
   gravar('lvip-pedido', carrinho);
   atualizarPedido();
-  if (q > antes && origem !== 'gaveta') {
+  if (q > antes && origem !== 'gaveta' && origem !== 'silencio') {
     avisar(`${p.nome} adicionado ao pedido`);
-    const b = $('.btn-sacola'); b.classList.remove('pulsa'); void b.offsetWidth; b.classList.add('pulsa');
+    pulsarSacola();
   }
 }
+function pulsarSacola() { const b = $('.btn-sacola'); b.classList.remove('pulsa'); void b.offsetWidth; b.classList.add('pulsa'); }
 
 function acaoCartao(id) {
   const p = PRODUTOS.get(id);
   const q = carrinho[id] || 0;
   if (p.esgotado) return '<button class="btn btn-linha" type="button" disabled>Esgotado</button>';
+  if (coresDoProduto(p).length) return botaoEscolherCores(urlProduto(BASE, p), qtdDoProduto(id));
   if (!q) return `<button class="btn btn-add" type="button" data-add="${esc(id)}">${icone('mais')}<span>Adicionar</span></button>`;
   return `<div class="passo-qtd" role="group" aria-label="Quantidade de ${esc(p.nome)}"><button type="button" data-passo="-1" data-id="${esc(id)}" aria-label="Diminuir">${icone('menos')}</button><span aria-live="polite">${q}</span><button type="button" data-passo="1" data-id="${esc(id)}" aria-label="Aumentar">${icone('mais')}</button></div>`;
 }
@@ -117,6 +132,7 @@ function atualizarPedido() {
   $('[data-barra-qtd]').textContent = n;
   $('[data-barra-total]').textContent = dinheiro(valorTotal());
   if (!$('#carrinho').hidden) renderGavetaPedido();
+  atualizarCoresNoPedido();
 }
 
 function renderGavetaPedido() {
@@ -129,13 +145,16 @@ function renderGavetaPedido() {
     return;
   }
   resumo.hidden = false;
-  corpo.innerHTML = itens.map(({ p, q }) => `<div class="item">
-    ${p.fotos[0] ? `<img src="${urlFoto(BASE, p.fotos[0], 400)}" alt="" loading="lazy">` : `<div class="sem-foto">${icone('laco')}</div>`}
-    <div><h3><a href="${urlProduto(BASE, p)}">${esc(p.nome)}</a></h3><p>REF ${esc(p.ref)} · ${dinheiro(p.preco)} ${esc(precoUnidade(p))}</p>
-      <button type="button" class="item-remover" data-remover="${esc(p.id)}">Remover</button></div>
+  corpo.innerHTML = itens.map(({ chave, p, q, cor }) => {
+    const foto = cor?.f || p.fotos[0];
+    return `<div class="item">
+    ${foto ? `<img src="${urlFoto(BASE, foto, 400)}" alt="" loading="lazy">` : `<div class="sem-foto">${icone('laco')}</div>`}
+    <div><h3><a href="${urlProduto(BASE, p)}">${esc(p.nome)}</a></h3>${cor ? `<p class="item-cor">Cor: <b>${esc(cor.nome)}</b></p>` : ''}<p>REF ${esc(p.ref)} · ${dinheiro(p.preco)} ${esc(precoUnidade(p))}</p>
+      <button type="button" class="item-remover" data-remover="${esc(chave)}">Remover</button></div>
     <div class="item-dir"><strong>${dinheiro(p.preco * q)}</strong>
-      <div class="passo-qtd"><button type="button" data-passo="-1" data-id="${esc(p.id)}" data-origem="gaveta" aria-label="Diminuir">${icone('menos')}</button><span>${q}</span><button type="button" data-passo="1" data-id="${esc(p.id)}" data-origem="gaveta" aria-label="Aumentar">${icone('mais')}</button></div></div>
-  </div>`).join('');
+      <div class="passo-qtd"><button type="button" data-passo="-1" data-id="${esc(chave)}" data-origem="gaveta" aria-label="Diminuir">${icone('menos')}</button><span>${q}</span><button type="button" data-passo="1" data-id="${esc(chave)}" data-origem="gaveta" aria-label="Aumentar">${icone('mais')}</button></div></div>
+  </div>`;
+  }).join('');
   const total = valorTotal();
   const min = Number(loja.pedidoMinimo) || 0;
   const falta = Math.max(0, min - total);
@@ -322,6 +341,90 @@ function prepararProduto() {
   }
   const campo = $('[data-qtd-produto] input');
   if (p && carrinho[p.id] && campo) campo.value = carrinho[p.id];
+  if (p && coresDoProduto(p).length) {
+    corDaFotoAtual();
+    palco?.addEventListener('scroll', corDaFotoAtual, { passive: true });
+  }
+}
+
+// ---------- escolha de cores (página do produto) ----------
+let escolhaCores = {}; // idCor -> quantidade escolhida (ainda não adicionada)
+let corVista = ''; // última cor tocada
+const produtoDaPagina = () => PRODUTOS.get($('[data-produto]')?.dataset.produto);
+
+function mostrarEscolhaCores() {
+  const p = produtoDaPagina();
+  if (!p || !$('[data-cores]')) return;
+  const cores = coresDoProduto(p);
+  let pecas = 0;
+  for (const c of cores) {
+    const q = escolhaCores[c.id] || 0;
+    pecas += q;
+    $(`[data-cor-qtd="${c.id}"]`).textContent = q;
+    $(`[data-cor="${c.id}"]`).classList.toggle('escolhida', q > 0);
+  }
+  const nCores = cores.filter((c) => escolhaCores[c.id] > 0).length;
+  $('[data-cores-resumo]').innerHTML = pecas
+    ? `<b>${pecas} ${pecas === 1 ? 'peça' : 'peças'}</b> em ${nCores} ${nCores === 1 ? 'cor' : 'cores'} · <b>${dinheiro(p.preco * pecas)}</b>`
+    : 'Escolha a quantidade de pelo menos uma cor.';
+  const b = $('[data-add-cores]');
+  b.disabled = !pecas;
+  b.querySelector('span').textContent = pecas ? `Adicionar ${pecas} ${pecas === 1 ? 'peça' : 'peças'} ao pedido` : 'Adicionar ao pedido';
+}
+
+/** Mostra, ao lado de cada cor, quantas já estão no pedido. */
+function atualizarCoresNoPedido() {
+  const p = produtoDaPagina();
+  if (!p || !$('[data-cores]')) return;
+  for (const c of coresDoProduto(p)) {
+    const q = carrinho[chaveItem(p.id, c.id)] || 0;
+    const el = $(`[data-cor-no-pedido="${c.id}"]`);
+    if (el) el.textContent = q ? `${q} no pedido` : '';
+  }
+}
+
+function verCor(idCor) {
+  const p = produtoDaPagina();
+  const cor = coresDoProduto(p).find((c) => c.id === idCor);
+  const i = cor?.f ? p.fotos.indexOf(cor.f) : -1;
+  $$('[data-cor]').forEach((el) => el.classList.toggle('vendo', el.dataset.cor === idCor));
+  corVista = idCor;
+  const palco = $('[data-galeria]');
+  if (i < 0 || !palco) return;
+  corDaFotoAtual();
+  palco.scrollTo({ left: palco.clientWidth * i, behavior: 'smooth' });
+  const r = palco.getBoundingClientRect();
+  if (r.bottom < 80 || r.top > innerHeight - 80) palco.scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+/** Nome da cor da foto que está aparecendo na galeria. */
+function corDaFotoAtual() {
+  const p = produtoDaPagina();
+  const palco = $('[data-galeria]');
+  const rotulo = $('[data-galeria-cor]');
+  if (!p || !palco || !rotulo) return;
+  const f = p.fotos[Math.round(palco.scrollLeft / palco.clientWidth)];
+  // a mesma foto pode servir para várias cores (ex.: foto única sortida): aí vale a cor que o cliente tocou
+  const daFoto = f ? coresDoProduto(p).filter((c) => c.foto === f.id) : [];
+  const cor = daFoto.find((c) => c.id === corVista) || (daFoto.length === 1 ? daFoto[0] : null);
+  rotulo.hidden = !cor;
+  if (cor) rotulo.textContent = `Cor: ${cor.nome}`;
+}
+
+function adicionarCores(id) {
+  const p = PRODUTOS.get(id);
+  const escolhidas = coresDoProduto(p).filter((c) => escolhaCores[c.id] > 0);
+  if (!escolhidas.length) return;
+  let pecas = 0;
+  for (const c of escolhidas) {
+    const chave = chaveItem(p.id, c.id);
+    pecas += escolhaCores[c.id];
+    definirQtd(chave, (carrinho[chave] || 0) + escolhaCores[c.id], 'silencio');
+  }
+  escolhaCores = {};
+  mostrarEscolhaCores();
+  avisar(`${pecas} ${pecas === 1 ? 'peça adicionada' : 'peças adicionadas'} ao pedido (${escolhidas.map((c) => c.nome).join(', ')})`);
+  pulsarSacola();
 }
 
 // ---------- pontos das fotos nos cartões ----------
@@ -338,6 +441,9 @@ document.addEventListener('click', async (e) => {
   if (!t) return;
   const d = t.dataset;
   if (d.add) { definirQtd(d.add, (carrinho[d.add] || 0) + 1); return; }
+  if (d.corPasso) { escolhaCores[d.corId] = Math.max(0, Math.min(999, (escolhaCores[d.corId] || 0) + Number(d.corPasso))); mostrarEscolhaCores(); return; }
+  if (d.verCor) { verCor(d.verCor); return; }
+  if (d.addCores) { adicionarCores(d.addCores); return; }
   if (d.passo) { definirQtd(d.id, (carrinho[d.id] || 0) + Number(d.passo), d.origem); return; }
   if (d.remover) { definirQtd(d.remover, 0, 'gaveta'); return; }
   if (d.fav) { alternarFavorito(d.fav); return; }

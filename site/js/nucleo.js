@@ -73,6 +73,33 @@ export function precoUnidade(p) {
   return p.unidade ? `/ ${p.unidade}` : '';
 }
 
+// ---------- cores (variações) ----------
+// No catálogo: p.temCores = true e p.cores = [{ id: 'c1', nome: 'Rosa', foto: '<id de uma das fotos do produto>' }].
+/** Cores que o cliente pode escolher (vazio = produto sem cores, funciona como sempre). */
+export function coresDoProduto(p) {
+  if (!p || !p.temCores || !Array.isArray(p.cores)) return [];
+  return p.cores.filter((c) => c && c.id && String(c.nome || '').trim())
+    .map((c) => ({ ...c, nome: String(c.nome).trim(), f: p.fotos.find((f) => f.id === c.foto) || null }));
+}
+
+/** Chave do item no pedido: "idProduto" ou "idProduto::idCor". */
+export const chaveItem = (id, cor) => (cor ? `${id}::${cor}` : id);
+export function lerChaveItem(chave) {
+  const [id, cor = ''] = String(chave).split('::');
+  return { id, cor };
+}
+
+/** Bolinhas com as fotos das cores (cartão do produto). */
+export function bolinhasCores(p, base, max = 5) {
+  const cores = coresDoProduto(p);
+  if (!cores.length) return '';
+  const mostrar = cores.length > max ? cores.slice(0, max - 1) : cores;
+  const resto = cores.length - mostrar.length;
+  return `<div class="card-cores" title="${esc(cores.map((c) => c.nome).join(', '))}"><span class="bolinhas" aria-hidden="true">${mostrar.map((c) => (c.f
+    ? `<img src="${urlFoto(base, c.f, 400)}" alt="" loading="lazy" decoding="async">`
+    : `<i>${esc(c.nome.slice(0, 1))}</i>`)).join('')}${resto ? `<b>+${resto}</b>` : ''}</span><span>${cores.length} cores</span></div>`;
+}
+
 const ICONE = (nome, extra = '') => `<svg class="i ${extra}" aria-hidden="true"><use href="#i-${nome}"></use></svg>`;
 export { ICONE as icone };
 
@@ -83,6 +110,7 @@ export function cartaoProduto(p, ctx) {
   const campanha = ativas.find((c) => c.produtos.includes(p.id));
   const fotos = p.fotos.length ? p.fotos : [null];
   const url = urlProduto(base, p);
+  const nCores = coresDoProduto(p).length;
   const imgs = fotos.map((f, i) => f
     ? `<img src="${urlFoto(base, f, 800)}" srcset="${srcsetFoto(base, f)}" sizes="(min-width: 1100px) 260px, (min-width: 700px) 30vw, 46vw" width="${f.w}" height="${f.h}" alt="${esc(p.nome)}${fotos.length > 1 ? ` — foto ${i + 1}` : ''}" ${i === 0 && eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`
     : `<div class="sem-foto">${ICONE('laco')}</div>`).join('');
@@ -101,12 +129,19 @@ export function cartaoProduto(p, ctx) {
   <div class="card-corpo">
     <p class="card-meta">${esc(cat ? cat.nome : '')}<span>REF ${esc(p.ref)}</span></p>
     <h3 class="card-nome"><a href="${url}">${esc(p.nome)}</a></h3>
+    ${bolinhasCores(p, base)}
     <p class="preco"><strong>${dinheiro(p.preco)}</strong> <span>${esc(precoUnidade(p))}</span></p>
     <div class="card-acao" data-acao="${esc(p.id)}">${p.esgotado
       ? '<button class="btn btn-linha" type="button" disabled>Esgotado</button>'
+      : nCores ? botaoEscolherCores(url, 0)
       : `<button class="btn btn-add" type="button" data-add="${esc(p.id)}">${ICONE('mais')}<span>Adicionar</span></button>`}</div>
   </div>
 </article>`;
+}
+
+/** Botão do cartão para produtos com cores: leva à página do produto, onde o cliente escolhe. */
+export function botaoEscolherCores(url, noPedido) {
+  return `<a class="btn btn-add" href="${url}">${ICONE('mais')}<span>${noPedido ? `${noPedido} no pedido · cores` : 'Escolher cores'}</span></a>`;
 }
 
 /** Ordena: disponíveis primeiro, esgotados no fim, mantendo a ordem do painel. */
@@ -145,11 +180,25 @@ export function dadosPublicos(dados) {
 export function mensagemPedido(loja, itens, extras = {}) {
   const linhas = [loja.mensagemPedido || 'Olá! Gostaria de fazer este pedido:', ''];
   let total = 0;
-  for (const { p, q } of itens) {
+  // itens do mesmo produto em cores diferentes saem juntos: uma linha por cor
+  const grupos = new Map();
+  for (const it of itens) {
+    if (!grupos.has(it.p.id)) grupos.set(it.p.id, []);
+    grupos.get(it.p.id).push(it);
+  }
+  for (const grupo of grupos.values()) {
+    const { p } = grupo[0];
+    const q = grupo.reduce((s, x) => s + x.q, 0);
     const sub = p.preco * q;
     total += sub;
-    linhas.push(`• ${q}× ${p.nome} — REF ${p.ref}`);
-    linhas.push(`   ${dinheiro(p.preco)} ${precoUnidade(p)} → ${dinheiro(sub)}`);
+    const comCor = grupo.filter((x) => x.cor);
+    if (!comCor.length) {
+      linhas.push(`• ${q}× ${p.nome} — REF ${p.ref}`);
+    } else {
+      linhas.push(`• ${p.nome} — REF ${p.ref}`);
+      for (const x of grupo) linhas.push(`   ${x.q}× ${x.cor ? `Cor: ${x.cor.nome}` : 'Sem cor definida'}`);
+    }
+    linhas.push(`   ${comCor.length ? `${q} peças × ` : ''}${dinheiro(p.preco)} ${precoUnidade(p)} → ${dinheiro(sub)}`);
   }
   linhas.push('', `*Total dos produtos: ${dinheiro(total)}*`);
   if (extras.nome) linhas.push(`Nome: ${extras.nome}`);
@@ -161,6 +210,7 @@ export function mensagemPedido(loja, itens, extras = {}) {
 
 // ---------- link "fotos do pedido" ----------
 // O pedido vai codificado no próprio link (sem servidor): ?i=chave.qtd_chave.qtd
+// Item com cor: chave~idCor.qtd (ex.: 1a2b3c4d~c2.5)
 // A chave é o id do produto sem "produto-", encurtado para 8 letras quando isso não confunde com outro produto.
 const PREFIXO_ID = 'produto-';
 const idCurto = (id) => (String(id).startsWith(PREFIXO_ID) ? String(id).slice(PREFIXO_ID.length) : String(id));
@@ -174,22 +224,24 @@ export function chaveProduto(id, todosIds) {
 }
 
 export function codificarItensPedido(itens, todosIds) {
-  return itens.map(({ p, q }) => `${chaveProduto(p.id, todosIds)}.${q}`).join('_');
+  return itens.map(({ p, q, cor }) => `${chaveProduto(p.id, todosIds)}${cor ? `~${cor.id}` : ''}.${q}`).join('_');
 }
 
-/** Lê ?i= de volta para [{ chave, q, p }] (p = null se o produto saiu do catálogo). */
+/** Lê ?i= de volta para [{ chave, q, p, cor }] (p = null se o produto saiu do catálogo; cor = null sem cor). */
 export function decodificarItensPedido(codigo, produtos) {
   const porCurto = new Map(produtos.map((p) => [idCurto(p.id), p]));
   return String(codigo || '').split('_').map((parte) => {
-    const m = /^([a-z0-9-]+)\.(\d{1,3})$/i.exec(parte.trim());
+    const m = /^([a-z0-9-]+)(?:~([a-z0-9]{1,12}))?\.(\d{1,3})$/i.exec(parte.trim());
     if (!m) return null;
     const chave = m[1].toLowerCase();
+    const idCor = m[2] ? m[2].toLowerCase() : '';
     let p = porCurto.get(chave) || null;
     if (!p) {
       const candidatos = produtos.filter((x) => idCurto(x.id).startsWith(chave));
       if (candidatos.length === 1) [p] = candidatos;
     }
-    return { chave, q: Number(m[2]), p };
+    const cor = idCor ? (p && coresDoProduto(p).find((c) => c.id === idCor)) || { id: idCor, nome: '', f: null } : null;
+    return { chave: idCor ? `${chave}~${idCor}` : chave, q: Number(m[3]), p, cor };
   }).filter((x) => x && x.q > 0);
 }
 
